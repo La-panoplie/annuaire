@@ -1,6 +1,8 @@
 :root {
   --bg: #f7f7f5; --card: #ffffff; --text: #1c1c1c; --muted: #5f6b76;
-  --accent: #0b6e4f; --line: #e2e4e8;
+  --accent: #0b6e4f; --accent-strong: #0b6e4f; --focus: #0b6e4f; --line: #e2e4e8;
+  --badge-bg: #eef1f4; --oss-bg: #dff0e8; --prop-bg: #f7e8e8; --prop-text: #8f2f2f;
+  --uc-bg: #e3edf7; --uc-text: #1f4e79;
 }
 * { box-sizing: border-box; }
 body {
@@ -8,44 +10,58 @@ body {
   font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
   line-height: 1.5;
 }
+.sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+.skip-link {
+  position: absolute; left: 1rem; top: -5rem; z-index: 10;
+  background: var(--accent-strong); color: #fff;
+  padding: 0.6rem 1rem; border-radius: 6px; font-weight: 600;
+  transition: top 0.15s ease;
+}
+.skip-link:focus-visible { top: 1rem; color: #fff; }
 header { padding: 1.5rem 1rem 0.5rem; max-width: 60rem; margin: 0 auto; }
 h1 { margin: 0; letter-spacing: 0.02em; }
 .tagline { color: var(--muted); margin: 0.5rem 0 0; }
+#filters-toggle { display: none; }
+#filters-panel { max-width: 60rem; margin: 1rem auto 0; padding: 0 1rem; }
 #filters {
-  max-width: 60rem; margin: 1rem auto; padding: 0 1rem;
   display: flex; flex-wrap: wrap; gap: 0.75rem;
 }
-#filters label { display: flex; flex-direction: column; gap: 0.25rem; font-size: 0.9rem; }
+#filters label { display: flex; flex-direction: column; gap: 0.25rem; font-size: 0.9rem; flex: 1 1 10rem; }
 input, select {
-  font: inherit; padding: 0.45rem 0.6rem; border: 1px solid var(--line);
-  border-radius: 6px; background: var(--card); color: var(--text);
+  font: inherit; padding: 0.45rem 0.6rem; min-height: 44px; width: 100%;
+  border: 1px solid var(--line); border-radius: 6px; background: var(--card); color: var(--text);
 }
-input:focus-visible, select:focus-visible { outline: 3px solid var(--accent); outline-offset: 1px; }
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible {
+  outline: 3px solid var(--focus); outline-offset: 1px;
+}
 #count { max-width: 60rem; margin: 0 auto; padding: 0 1rem; color: var(--muted); }
 #grid {
   max-width: 60rem; margin: 0 auto; padding: 0 1rem 2rem;
-  display: grid; grid-template-columns: repeat(auto-fill, minmax(19rem, 1fr)); gap: 1rem;
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(min(19rem, 100%), 1fr)); gap: 1rem;
 }
+#grid:focus { outline: none; }
 .card {
   background: var(--card); border: 1px solid var(--line); border-radius: 10px;
   padding: 1rem; display: flex; flex-direction: column; gap: 0.4rem;
 }
 .card h2 { margin: 0; font-size: 1.1rem; }
 .cat { color: var(--muted); font-size: 0.85rem; margin: 0; }
-.badges { display: flex; flex-wrap: wrap; gap: 0.3rem; margin: 0; }
+.badges, .platforms { display: flex; flex-wrap: wrap; gap: 0.3rem; margin: 0; padding: 0; list-style: none; }
 .badge {
   font-size: 0.75rem; padding: 0.15rem 0.5rem; border-radius: 999px;
-  background: #eef1f4; color: var(--text);
+  background: var(--badge-bg); color: var(--text);
 }
-.badge.oss { background: #dff0e8; color: #0b6e4f; font-weight: 600; }
-.badge.proprietary { background: #f7e8e8; color: #8f2f2f; font-weight: 600; }
-.badge.uc { background: #e3edf7; color: #1f4e79; }
-.platforms { display: flex; gap: 0.3rem; margin: 0; }
+.badge.oss { background: var(--oss-bg); color: var(--accent-strong); font-weight: 600; }
+.badge.proprietary { background: var(--prop-bg); color: var(--prop-text); font-weight: 600; }
+.badge.uc { background: var(--uc-bg); color: var(--uc-text); }
 .os {
   font-size: 0.75rem; font-weight: 700; padding: 0.15rem 0.4rem;
-  border-radius: 4px; background: #eef1f4; color: #8b939b;
+  border-radius: 4px; background: var(--badge-bg); color: var(--muted);
 }
-.os.on { background: var(--accent); color: #fff; }
+.os.on { background: var(--accent-strong); color: #fff; }
 .meta { display: flex; flex-wrap: wrap; gap: 0.4rem; align-items: center; font-size: 0.85rem; margin: 0; }
 .notes {
   font-size: 0.85rem; color: var(--muted); margin: 0;
@@ -53,9 +69,40 @@ input:focus-visible, select:focus-visible { outline: 3px solid var(--accent); ou
 }
 footer { max-width: 60rem; margin: 0 auto; padding: 1rem; color: var(--muted); font-size: 0.85rem; }
 a { color: var(--accent); }
+
+@media (max-width: 48rem) {
+  header { display: flex; flex-direction: column; }
+  #filters-toggle {
+    display: inline-flex; align-items: center; gap: 0.6rem;
+    width: 100%; min-height: 44px; margin-top: 0.75rem; padding: 0.6rem 0.9rem;
+    font: inherit; font-weight: 600; text-align: left; cursor: pointer;
+    background: var(--card); color: var(--text);
+    border: 1px solid var(--line); border-radius: 8px;
+  }
+  .burger { display: inline-flex; flex-direction: column; gap: 4px; }
+  .burger span { display: block; width: 18px; height: 2px; background: var(--text); border-radius: 1px; }
+  #filters-panel { display: none; margin-top: 0.75rem; }
+  #filters-panel.open { display: block; }
+  #filters-panel.open #filters {
+    flex-direction: column; align-items: stretch;
+    background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 1rem;
+  }
+  #filters label { flex: 1 1 auto; width: 100%; }
+}
+
 @media (prefers-color-scheme: dark) {
-  :root { --bg: #101214; --card: #191c1f; --text: #e8e8e8; --muted: #9aa4ad; --line: #2a2f34; }
-  .badge { background: #23272c; color: #d8d8d8; }
-  .badge.uc { background: #1d2836; color: #a8c7e8; }
-  .os { background: #23272c; }
+  :root {
+    --bg: #101214; --card: #191c1f; --text: #e8e8e8; --muted: #9aa4ad; --line: #2a2f34;
+    --accent: #5ad19a; --accent-strong: #0b6e4f; --focus: #5ad19a;
+    --badge-bg: #23272c; --oss-bg: #1d3a30; --prop-bg: #3a2323; --prop-text: #e08a8a;
+    --uc-bg: #1d2836; --uc-text: #a8c7e8;
+  }
+  .badge { background: var(--badge-bg); color: #d8d8d8; }
+  .badge.oss { background: var(--oss-bg); color: var(--accent); }
+  .os { background: var(--badge-bg); }
+  .os.on { background: var(--accent-strong); color: #fff; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; animation: none !important; }
 }

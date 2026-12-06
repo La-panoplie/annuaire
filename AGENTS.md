@@ -42,6 +42,7 @@
 - Tester chaque écran **au clavier seul**, et si possible avec un lecteur d'écran (NVDA, Orca, VoiceOver).
 - Mode sombre via `prefers-color-scheme` : ne pas casser les contrastes.
 - Le site doit rester fonctionnel hors ligne sur les données locales (fichiers relatifs, pas d'appel externe).
+- Le site est responsive : sous 48 rem, le panneau de filtres est replié derrière un bouton « Filtres » (`aria-expanded`/`aria-controls`, fermeture avec Échap et renvoi du focus au bouton). Toute évolution doit rester utilisable au clavier seul et testée à ce niveau (ADR-007).
 
 ## Workflow
 

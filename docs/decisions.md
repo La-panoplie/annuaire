@@ -35,3 +35,9 @@
 **Décision.** Chaque fiche porte 1 à 3 `usecases` issus d'un vocabulaire contrôlé de 37 besoins (documenté dans `data/schema.md`). Le site expose un filtre « Besoin » qui liste ensemble tous les outils couvrant un même besoin.
 
 **Conséquences.** Les « doublons » deviennent des **alternatives explicites** : on ne supprime jamais un outil parce qu'un autre fait la même chose, on documente leurs besoins communs. Le vocabulaire ne grandit que par ajout d'une entrée dans `schema.md` (jamais de slug libre dans les fiches). Un besoin sans aucun outil libre multi-OS est un manque prioritaire pour la fabrique d'outils, ce qui affine la matrice des manques : on distingue désormais un besoin non couvert d'un besoin déjà couvert ailleurs.
+
+## ADR-007 — Site responsive et accessibilité renforcée
+
+**Décision.** Le site passe en responsive : sous 48 rem, le panneau de filtres est replié derrière un bouton « Filtres » (menu adaptatif), les cartes passent en colonne unique et les cibles tactiles atteignent 44 px minimum. L'accessibilité est traitée comme un critère bloquant, conforme à la charte de societe-inclusive.org (RGAA A/AA) : lien d'évitement, focus visible (contour 3 px, ratio 6,25:1), contrastes AA en clair comme en sombre, compteur de résultats en `aria-live="polite"`, listes sémantiques pour badges et plateformes, `prefers-reduced-motion` respecté. La maquette de référence est dans le fichier Figma « La Panoplie — annuaire responsive & accessible (maquette mobile) ». Toujours HTML/CSS/JS vanilla, sans framework ni build (ADR-005).
+
+**Conséquences.** Chaque écran modifié doit être testé au clavier seul et, si possible, avec un lecteur d'écran. Les ratios de contraste des nouvelles couleurs doivent être recalculés si la palette évolue. Vérifié avec Lighthouse (Brave) : score accessibilité 100/100 en desktop clair, mobile 390px et desktop sombre.

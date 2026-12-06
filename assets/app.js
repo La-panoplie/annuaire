@@ -91,7 +91,10 @@ function platformsHtml(t) {
   var s = "";
   for (var i = 0; i < OS.length; i++) {
     var on = t.platforms[OS[i][0]];
-    s += '<span class="os' + (on ? " on" : "") + '" title="' + OS[i][1] + (on ? " : disponible" : " : non disponible") + '">' + OS[i][1].substring(0, 3) + "</span>";
+    s += '<li class="os' + (on ? " on" : "") + '">'
+      + '<span aria-hidden="true">' + OS[i][1].substring(0, 3) + "</span>"
+      + '<span class="sr-only">' + OS[i][1] + (on ? ", disponible" : ", non disponible") + "</span>"
+      + "</li>";
   }
   return s;
 }
@@ -100,12 +103,12 @@ function card(t) {
   var badges = "";
   for (var i = 0; i < t.handicaps.length; i++) {
     var h = t.handicaps[i];
-    badges += '<span class="badge hand">' + (HANDICAPS[h] || h) + "</span>";
+    badges += '<li class="badge hand">' + (HANDICAPS[h] || h) + "</li>";
   }
   var needs = "";
   for (var i = 0; i < t.usecases.length; i++) {
     var u = t.usecases[i];
-    needs += '<span class="badge uc" title="Besoin couvert">' + (USECASES[u] || u) + "</span>";
+    needs += '<li class="badge uc">' + (USECASES[u] || u) + "</li>";
   }
   var site = t.website ? ' <a href="' + t.website + '">Site officiel</a>' : "";
   var oss = t.openSource
@@ -116,9 +119,9 @@ function card(t) {
     + "<h2>" + t.name + "</h2>"
     + '<p class="cat">' + (CATEGORIES[t.category] || t.category) + "</p>"
     + "<p>" + t.description + "</p>"
-    + '<p class="badges">' + badges + "</p>"
-    + '<p class="badges needs">' + needs + "</p>"
-    + '<p class="platforms">' + platformsHtml(t) + "</p>"
+    + '<ul class="badges">' + badges + "</ul>"
+    + '<ul class="badges needs" aria-label="Besoins couverts">' + needs + "</ul>"
+    + '<ul class="platforms" aria-label="Plateformes disponibles">' + platformsHtml(t) + "</ul>"
     + '<p class="meta">' + oss + '<span class="badge">' + t.price + "</span>" + site + "</p>"
     + notes
     + "</article>";
@@ -143,7 +146,26 @@ function render() {
   });
   var grid = el("grid");
   grid.innerHTML = shown.map(card).join("");
+  grid.setAttribute("aria-busy", "false");
   el("count").textContent = shown.length + " outil" + (shown.length > 1 ? "s" : "") + " affiché" + (shown.length > 1 ? "s" : "") + " sur " + tools.length;
+}
+
+function initFiltersMenu() {
+  var toggle = el("filters-toggle");
+  var panel = el("filters-panel");
+  function setOpen(open) {
+    panel.classList.toggle("open", open);
+    toggle.setAttribute("aria-expanded", open ? "true" : "false");
+  }
+  toggle.addEventListener("click", function () {
+    setOpen(toggle.getAttribute("aria-expanded") !== "true");
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && toggle.getAttribute("aria-expanded") === "true") {
+      setOpen(false);
+      toggle.focus();
+    }
+  });
 }
 
 fetch("data/tools.json")
@@ -153,6 +175,7 @@ fetch("data/tools.json")
     initSelect("category", CATEGORIES);
     initSelect("handicap", HANDICAPS);
     initSelect("besoin", USECASES);
+    initFiltersMenu();
     ["q", "category", "handicap", "besoin", "os", "oss"].forEach(function (id) {
       el(id).addEventListener("input", render);
     });
@@ -160,4 +183,5 @@ fetch("data/tools.json")
   })
   .catch(function () {
     el("grid").innerHTML = "<p>Impossible de charger les fiches.</p>";
+    el("grid").setAttribute("aria-busy", "false");
   });

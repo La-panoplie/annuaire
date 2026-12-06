@@ -67,6 +67,7 @@ Chaque fiche est un objet du tableau `tools` dans `data/tools.json`.
 
 ## Règles
 
+- Le filtre « Prix » du site classe chaque fiche selon le **début** du champ `price` : `gratuit`, `freemium` ou `payant` (les précisions entre parenthèses ne changent pas la catégorie).
 - La couverture OS est **la matrice des manques** : une case à `false` qui devrait être comblée est un candidat issue.
 - Si `openSource` est `true`, renseigner `license`.
 - Chaque fiche porte **entre 1 et 3 `usecases`** pris dans le vocabulaire ci-dessus. Deux outils partageant un `usecase` sont des alternatives : le filtre « Besoin » du site les affiche ensemble.

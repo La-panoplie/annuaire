@@ -41,3 +41,9 @@
 **Décision.** Le site passe en responsive : sous 48 rem, le panneau de filtres est replié derrière un bouton « Filtres » (menu adaptatif), les cartes passent en colonne unique et les cibles tactiles atteignent 44 px minimum. L'accessibilité est traitée comme un critère bloquant, conforme à la charte de societe-inclusive.org (RGAA A/AA) : lien d'évitement, focus visible (contour 3 px, ratio 6,25:1), contrastes AA en clair comme en sombre, compteur de résultats en `aria-live="polite"`, listes sémantiques pour badges et plateformes, `prefers-reduced-motion` respecté. La maquette de référence est dans le fichier Figma « La Panoplie — annuaire responsive & accessible (maquette mobile) ». Toujours HTML/CSS/JS vanilla, sans framework ni build (ADR-005).
 
 **Conséquences.** Chaque écran modifié doit être testé au clavier seul et, si possible, avec un lecteur d'écran. Les ratios de contraste des nouvelles couleurs doivent être recalculés si la palette évolue. Vérifié avec Lighthouse (Brave) : score accessibilité 100/100 en desktop clair, mobile 390px et desktop sombre.
+
+## ADR-008 — Filtre « Prix », liens externes en nouvel onglet et vérification des URL
+
+**Décision.** Le site expose un filtre « Prix » qui classe chaque fiche selon le début du champ `price` (`gratuit`, `freemium`, `payant`). Les liens « Site officiel » s'ouvrent dans un nouvel onglet (`target="_blank" rel="noopener noreferrer"`). Chaque URL de fiche est vérifiée périodiquement : lien déplacé = URL corrigée, outil disparu = fiche retirée.
+
+**Conséquences.** Le champ `price` garde ses précisions libres entre parenthèses, mais sa catégorie de filtre est son préfixe. Toute fiche ajoutée doit porter un `website` vérifiable. Le retrait d'une fiche reste documenté en PR (règle « jamais de suppression sans discussion » : la PR joue ce rôle).

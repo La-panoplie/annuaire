@@ -110,7 +110,7 @@ function card(t) {
     var u = t.usecases[i];
     needs += '<li class="badge uc">' + (USECASES[u] || u) + "</li>";
   }
-  var site = t.website ? ' <a href="' + t.website + '">Site officiel</a>' : "";
+  var site = t.website ? ' <a href="' + t.website + '" target="_blank" rel="noopener noreferrer">Site officiel</a>' : "";
   var oss = t.openSource
     ? '<span class="badge oss">Open source</span>'
     : '<span class="badge proprietary">Propriétaire</span>';
@@ -127,6 +127,14 @@ function card(t) {
     + "</article>";
 }
 
+function priceCategory(p) {
+  p = (p || "").toLowerCase();
+  if (p.indexOf("gratuit") === 0) return "gratuit";
+  if (p.indexOf("freemium") === 0) return "freemium";
+  if (p.indexOf("payant") === 0) return "payant";
+  return "";
+}
+
 function render() {
   var q = el("q").value.trim().toLowerCase();
   var cat = el("category").value;
@@ -134,6 +142,7 @@ function render() {
   var besoin = el("besoin").value;
   var os = el("os").value;
   var oss = el("oss").value;
+  var prix = el("prix").value;
   var shown = tools.filter(function (t) {
     if (q && (t.name + " " + t.description).toLowerCase().indexOf(q) === -1) return false;
     if (cat && t.category !== cat) return false;
@@ -142,6 +151,7 @@ function render() {
     if (os && !t.platforms[os]) return false;
     if (oss === "libre" && !t.openSource) return false;
     if (oss === "propriétaire" && t.openSource) return false;
+    if (prix && priceCategory(t.price) !== prix) return false;
     return true;
   });
   var grid = el("grid");
@@ -176,7 +186,7 @@ fetch("data/tools.json")
     initSelect("handicap", HANDICAPS);
     initSelect("besoin", USECASES);
     initFiltersMenu();
-    ["q", "category", "handicap", "besoin", "os", "oss"].forEach(function (id) {
+    ["q", "category", "handicap", "besoin", "os", "oss", "prix"].forEach(function (id) {
       el(id).addEventListener("input", render);
     });
     render();

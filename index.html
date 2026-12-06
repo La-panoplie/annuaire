@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>La Panoplie — outils d'assistance libres et multi-OS</title>
-<meta name="description" content="L'annuaire vivant des outils numériques d'assistance : filtres par handicap, système et licence, et matrice des manques à combler.">
+<meta name="description" content="L'annuaire vivant des outils numériques d'assistance : filtres par handicap, besoin, système et licence, et matrice des manques à combler.">
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
@@ -19,6 +19,9 @@
   </label>
   <label>Catégorie
     <select id="category"><option value="">Toutes</option></select>
+  </label>
+  <label>Besoin
+    <select id="besoin" title="Affiche tous les outils qui répondent au même besoin : ce sont des alternatives entre eux."><option value="">Tous</option></select>
   </label>
   <label>Sur l'OS
     <select id="os">
@@ -42,6 +45,7 @@
 <main id="grid" aria-busy="true"><p>Chargement des fiches...</p></main>
 <footer>
   <p>Un outil manque ? Une case vide de la matrice vous intrigue ? Ouvrez une issue sur <a href="https://github.com/La-panoplie/annuaire/issues">GitHub</a>.</p>
+  <p>Deux outils qui répondent au même besoin sont des alternatives : le filtre « Besoin » les affiche ensemble.</p>
   <p>Code MIT · Données CC BY-SA 4.0 · Projet communautaire La Panoplie</p>
 </footer>
 <script src="assets/app.js"></script>

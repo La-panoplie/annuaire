@@ -26,6 +26,45 @@ var HANDICAPS = {
   "handicap-moteur": "Handicap moteur",
   polyhandicap: "Polyhandicap"
 };
+var USECASES = {
+  "lecture-vocale": "Lire un texte à voix haute",
+  "lecture-epub": "Lire des livres numériques",
+  "adaptation-texte": "Adapter visuellement un texte",
+  "simplification-texte": "Simplifier un texte complexe",
+  "correction": "Corriger l'orthographe et la grammaire",
+  "prediction-de-mots": "Prédire les mots pendant la frappe",
+  "dictee-vocale": "Dicter du texte",
+  "transcription": "Transcrire de l'audio en texte",
+  "sous-titrage-live": "Sous-titrer en direct",
+  "appels-sous-titres": "Téléphoner avec sous-titres",
+  "police-lisible": "Police adaptée à la lecture",
+  "lecteur-ecran": "Lire l'écran (cécité)",
+  "agrandissement-ecran": "Agrandir l'écran",
+  "braille": "Sortie braille",
+  "vision-ia": "Décrire l'environnement par caméra",
+  "navigation-audio": "Se déplacer avec l'audio",
+  "caa-pictogrammes": "Communiquer avec des pictogrammes",
+  "caa-texte": "Communiquer en tapant du texte",
+  "planches-pictos": "Créer des supports en pictogrammes",
+  "routines-visuelles": "Emplois du temps et routines visuelles",
+  "saisie-alternative": "Saisir sans clavier standard",
+  "commande-oculaire": "Piloter au regard",
+  "souris-tete": "Contrôler le pointeur avec la tête",
+  "controle-environnement": "Contrôler son environnement",
+  "cause-a-effet": "Relation cause à effet",
+  "calculatrice": "Calculer",
+  "entrainement-nombres": "Entraîner le sens des nombres",
+  "visualisation-maths": "Visualiser les maths",
+  "ecriture-maths": "Écrire les maths au clavier",
+  "gestion-taches": "Gérer tâches et rappels",
+  "suivi-habitudes": "Suivre des habitudes",
+  "concentration": "Soutenir la concentration",
+  "cartes-mentales": "Organiser les idées en cartes",
+  "notes-audio": "Structurer des notes audio",
+  "notes-manuscrites": "Prendre des notes manuscrites",
+  "exercices-adaptes": "Exercices scolaires adaptés",
+  "agenda-scolaire": "Organisation scolaire"
+};
 var OS = [
   ["windows", "Windows"],
   ["macos", "macOS"],
@@ -63,6 +102,11 @@ function card(t) {
     var h = t.handicaps[i];
     badges += '<span class="badge hand">' + (HANDICAPS[h] || h) + "</span>";
   }
+  var needs = "";
+  for (var i = 0; i < t.usecases.length; i++) {
+    var u = t.usecases[i];
+    needs += '<span class="badge uc" title="Besoin couvert">' + (USECASES[u] || u) + "</span>";
+  }
   var site = t.website ? ' <a href="' + t.website + '">Site officiel</a>' : "";
   var oss = t.openSource
     ? '<span class="badge oss">Open source</span>'
@@ -73,6 +117,7 @@ function card(t) {
     + '<p class="cat">' + (CATEGORIES[t.category] || t.category) + "</p>"
     + "<p>" + t.description + "</p>"
     + '<p class="badges">' + badges + "</p>"
+    + '<p class="badges needs">' + needs + "</p>"
     + '<p class="platforms">' + platformsHtml(t) + "</p>"
     + '<p class="meta">' + oss + '<span class="badge">' + t.price + "</span>" + site + "</p>"
     + notes
@@ -83,12 +128,14 @@ function render() {
   var q = el("q").value.trim().toLowerCase();
   var cat = el("category").value;
   var hand = el("handicap").value;
+  var besoin = el("besoin").value;
   var os = el("os").value;
   var oss = el("oss").value;
   var shown = tools.filter(function (t) {
     if (q && (t.name + " " + t.description).toLowerCase().indexOf(q) === -1) return false;
     if (cat && t.category !== cat) return false;
     if (hand && t.handicaps.indexOf(hand) === -1) return false;
+    if (besoin && t.usecases.indexOf(besoin) === -1) return false;
     if (os && !t.platforms[os]) return false;
     if (oss === "libre" && !t.openSource) return false;
     if (oss === "propriétaire" && t.openSource) return false;
@@ -105,7 +152,8 @@ fetch("data/tools.json")
     tools = d.tools;
     initSelect("category", CATEGORIES);
     initSelect("handicap", HANDICAPS);
-    ["q", "category", "handicap", "os", "oss"].forEach(function (id) {
+    initSelect("besoin", USECASES);
+    ["q", "category", "handicap", "besoin", "os", "oss"].forEach(function (id) {
       el(id).addEventListener("input", render);
     });
     render();

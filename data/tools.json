@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "tools": [
     {
       "slug": "nvda",
@@ -9,6 +9,9 @@
       "handicaps": [
         "cecite",
         "malvoyance"
+      ],
+      "usecases": [
+        "lecteur-ecran"
       ],
       "platforms": {
         "windows": true,
@@ -33,6 +36,9 @@
         "malvoyance",
         "cecite"
       ],
+      "usecases": [
+        "lecture-vocale"
+      ],
       "platforms": {
         "windows": true,
         "macos": false,
@@ -53,6 +59,10 @@
       "handicaps": [
         "dyslexie",
         "dysphasie"
+      ],
+      "usecases": [
+        "lecture-vocale",
+        "adaptation-texte"
       ],
       "platforms": {
         "windows": true,
@@ -75,6 +85,10 @@
         "malvoyance",
         "cecite"
       ],
+      "usecases": [
+        "lecture-epub",
+        "lecture-vocale"
+      ],
       "platforms": {
         "windows": true,
         "macos": true,
@@ -96,6 +110,9 @@
       "handicaps": [
         "dyslexie"
       ],
+      "usecases": [
+        "adaptation-texte"
+      ],
       "platforms": {
         "windows": true,
         "macos": true,
@@ -114,6 +131,10 @@
       "handicaps": [
         "dyslexie",
         "dysorthographie"
+      ],
+      "usecases": [
+        "adaptation-texte",
+        "lecture-vocale"
       ],
       "platforms": {
         "windows": true,
@@ -134,6 +155,10 @@
       "handicaps": [
         "dyslexie",
         "dyspraxie"
+      ],
+      "usecases": [
+        "lecture-vocale",
+        "adaptation-texte"
       ],
       "platforms": {
         "windows": true,
@@ -157,6 +182,11 @@
         "dyspraxie",
         "tdah"
       ],
+      "usecases": [
+        "lecture-vocale",
+        "adaptation-texte",
+        "prediction-de-mots"
+      ],
       "platforms": {
         "windows": true,
         "macos": false,
@@ -177,6 +207,10 @@
         "dyslexie",
         "dysorthographie"
       ],
+      "usecases": [
+        "prediction-de-mots",
+        "lecture-vocale"
+      ],
       "platforms": {
         "windows": true,
         "macos": false,
@@ -196,6 +230,12 @@
       "handicaps": [
         "dyslexie",
         "dyspraxie"
+      ],
+      "usecases": [
+        "lecture-vocale",
+        "adaptation-texte",
+        "prediction-de-mots",
+        "dictee-vocale"
       ],
       "platforms": {
         "windows": true,
@@ -218,6 +258,9 @@
         "dyslexie",
         "malvoyance"
       ],
+      "usecases": [
+        "lecture-vocale"
+      ],
       "platforms": {
         "windows": true,
         "macos": true,
@@ -236,6 +279,10 @@
       "description": "Lecture vocale avancée sur iOS avec polices et réglages adaptés aux dys.",
       "handicaps": [
         "dyslexie"
+      ],
+      "usecases": [
+        "lecture-epub",
+        "lecture-vocale"
       ],
       "platforms": {
         "windows": false,
@@ -258,6 +305,9 @@
         "dyslexie",
         "tdah"
       ],
+      "usecases": [
+        "lecture-vocale"
+      ],
       "platforms": {
         "windows": true,
         "macos": true,
@@ -276,6 +326,10 @@
       "description": "Aide à la lecture et à l'écriture : lecture à voix haute, surlignage, confort visuel.",
       "handicaps": [
         "dyslexie"
+      ],
+      "usecases": [
+        "lecture-vocale",
+        "correction"
       ],
       "platforms": {
         "windows": true,
@@ -298,6 +352,10 @@
         "dyslexie",
         "dysphasie"
       ],
+      "usecases": [
+        "lecture-vocale",
+        "prediction-de-mots"
+      ],
       "platforms": {
         "windows": true,
         "macos": true,
@@ -317,6 +375,10 @@
       "handicaps": [
         "dyslexie",
         "dysorthographie"
+      ],
+      "usecases": [
+        "lecture-vocale",
+        "prediction-de-mots"
       ],
       "platforms": {
         "windows": true,
@@ -339,6 +401,9 @@
         "dyslexie",
         "tdah"
       ],
+      "usecases": [
+        "lecture-vocale"
+      ],
       "platforms": {
         "windows": true,
         "macos": true,
@@ -359,6 +424,9 @@
         "dyslexie",
         "malvoyance"
       ],
+      "usecases": [
+        "lecture-vocale"
+      ],
       "platforms": {
         "windows": true,
         "macos": false,
@@ -377,6 +445,9 @@
       "description": "Lecture vocale multilingue de documents avec export MP3.",
       "handicaps": [
         "dyslexie"
+      ],
+      "usecases": [
+        "lecture-vocale"
       ],
       "platforms": {
         "windows": true,
@@ -398,6 +469,9 @@
         "dyslexie",
         "malvoyance"
       ],
+      "usecases": [
+        "lecture-vocale"
+      ],
       "platforms": {
         "windows": false,
         "macos": false,
@@ -416,6 +490,9 @@
       "description": "Correcteur avancé de français : grammaire, orthographe, style.",
       "handicaps": [
         "dysorthographie"
+      ],
+      "usecases": [
+        "correction"
       ],
       "platforms": {
         "windows": true,
@@ -437,6 +514,9 @@
       "handicaps": [
         "dysorthographie"
       ],
+      "usecases": [
+        "correction"
+      ],
       "platforms": {
         "windows": true,
         "macos": false,
@@ -455,6 +535,9 @@
       "description": "Correcteur grammatical et orthographique multilingue, en ligne et intégrable.",
       "handicaps": [
         "dysorthographie"
+      ],
+      "usecases": [
+        "correction"
       ],
       "platforms": {
         "windows": true,
@@ -478,6 +561,9 @@
         "dysorthographie",
         "dyslexie"
       ],
+      "usecases": [
+        "correction"
+      ],
       "platforms": {
         "windows": true,
         "macos": true,
@@ -498,6 +584,9 @@
       "handicaps": [
         "dysorthographie"
       ],
+      "usecases": [
+        "correction"
+      ],
       "platforms": {
         "windows": true,
         "macos": true,
@@ -517,6 +606,9 @@
       "handicaps": [
         "dyslexie",
         "dysorthographie"
+      ],
+      "usecases": [
+        "correction"
       ],
       "platforms": {
         "windows": true,
@@ -539,6 +631,10 @@
         "dyslexie",
         "dysphasie"
       ],
+      "usecases": [
+        "prediction-de-mots",
+        "dictee-vocale"
+      ],
       "platforms": {
         "windows": true,
         "macos": true,
@@ -560,6 +656,9 @@
         "dysorthographie",
         "dyslexie"
       ],
+      "usecases": [
+        "prediction-de-mots"
+      ],
       "platforms": {
         "windows": true,
         "macos": false,
@@ -579,6 +678,9 @@
       "handicaps": [
         "dysorthographie",
         "handicap-moteur"
+      ],
+      "usecases": [
+        "prediction-de-mots"
       ],
       "platforms": {
         "windows": true,
@@ -601,6 +703,9 @@
         "dysorthographie",
         "tsa"
       ],
+      "usecases": [
+        "prediction-de-mots"
+      ],
       "platforms": {
         "windows": true,
         "macos": true,
@@ -620,6 +725,10 @@
       "handicaps": [
         "dyslexie",
         "dysphasie"
+      ],
+      "usecases": [
+        "simplification-texte",
+        "lecture-vocale"
       ],
       "platforms": {
         "windows": true,
@@ -641,6 +750,9 @@
         "dyslexie",
         "dyspraxie",
         "tsa"
+      ],
+      "usecases": [
+        "prediction-de-mots"
       ],
       "platforms": {
         "windows": true,
@@ -664,6 +776,9 @@
         "dyspraxie",
         "handicap-moteur"
       ],
+      "usecases": [
+        "dictee-vocale"
+      ],
       "platforms": {
         "windows": true,
         "macos": false,
@@ -685,6 +800,9 @@
         "dysorthographie",
         "handicap-moteur"
       ],
+      "usecases": [
+        "dictee-vocale"
+      ],
       "platforms": {
         "windows": true,
         "macos": false,
@@ -705,6 +823,9 @@
         "dysorthographie",
         "handicap-moteur"
       ],
+      "usecases": [
+        "dictee-vocale"
+      ],
       "platforms": {
         "windows": true,
         "macos": true,
@@ -724,6 +845,9 @@
         "surdite",
         "dyslexie",
         "handicap-moteur"
+      ],
+      "usecases": [
+        "transcription"
       ],
       "platforms": {
         "windows": true,
@@ -746,6 +870,9 @@
       "handicaps": [
         "dysorthographie"
       ],
+      "usecases": [
+        "dictee-vocale"
+      ],
       "platforms": {
         "windows": true,
         "macos": true,
@@ -764,6 +891,9 @@
       "description": "Police à lettres lestées réduisant les confusions et rotations visuelles des lettres.",
       "handicaps": [
         "dyslexie"
+      ],
+      "usecases": [
+        "police-lisible"
       ],
       "platforms": {
         "windows": true,
@@ -784,6 +914,9 @@
       "description": "Police conçue pour l'apprentissage de la lecture, lettres très distinctes.",
       "handicaps": [
         "dyslexie"
+      ],
+      "usecases": [
+        "police-lisible"
       ],
       "platforms": {
         "windows": true,
@@ -807,6 +940,9 @@
         "malvoyance",
         "dyslexie"
       ],
+      "usecases": [
+        "police-lisible"
+      ],
       "platforms": {
         "windows": true,
         "macos": true,
@@ -826,6 +962,9 @@
       "description": "Police spécialement dessinée pour les lecteurs dyslexiques.",
       "handicaps": [
         "dyslexie"
+      ],
+      "usecases": [
+        "police-lisible"
       ],
       "platforms": {
         "windows": true,
@@ -848,6 +987,9 @@
         "cecite",
         "malvoyance"
       ],
+      "usecases": [
+        "lecteur-ecran"
+      ],
       "platforms": {
         "windows": false,
         "macos": false,
@@ -868,6 +1010,9 @@
       "description": "Lecteur d'écran professionnel pour Windows.",
       "handicaps": [
         "cecite"
+      ],
+      "usecases": [
+        "lecteur-ecran"
       ],
       "platforms": {
         "windows": true,
@@ -890,6 +1035,9 @@
         "cecite",
         "malvoyance"
       ],
+      "usecases": [
+        "lecteur-ecran"
+      ],
       "platforms": {
         "windows": false,
         "macos": true,
@@ -907,6 +1055,9 @@
       "description": "Lecteur d'écran d'Android.",
       "handicaps": [
         "cecite"
+      ],
+      "usecases": [
+        "lecteur-ecran"
       ],
       "platforms": {
         "windows": false,
@@ -926,6 +1077,9 @@
       "description": "Agrandisseur d'écran couplé à un lecteur.",
       "handicaps": [
         "malvoyance"
+      ],
+      "usecases": [
+        "agrandissement-ecran"
       ],
       "platforms": {
         "windows": true,
@@ -947,6 +1101,9 @@
       "handicaps": [
         "malvoyance"
       ],
+      "usecases": [
+        "agrandissement-ecran"
+      ],
       "platforms": {
         "windows": true,
         "macos": true,
@@ -965,6 +1122,9 @@
       "description": "Pilotage des plages braille.",
       "handicaps": [
         "cecite"
+      ],
+      "usecases": [
+        "braille"
       ],
       "platforms": {
         "windows": true,
@@ -987,6 +1147,9 @@
       "handicaps": [
         "cecite"
       ],
+      "usecases": [
+        "braille"
+      ],
       "platforms": {
         "windows": true,
         "macos": true,
@@ -1008,6 +1171,9 @@
         "cecite",
         "malvoyance"
       ],
+      "usecases": [
+        "vision-ia"
+      ],
       "platforms": {
         "windows": false,
         "macos": false,
@@ -1028,6 +1194,9 @@
         "cecite",
         "malvoyance"
       ],
+      "usecases": [
+        "vision-ia"
+      ],
       "platforms": {
         "windows": false,
         "macos": false,
@@ -1046,6 +1215,9 @@
       "description": "OCR et lecture vocale sur smartphone et lunettes connectées.",
       "handicaps": [
         "cecite"
+      ],
+      "usecases": [
+        "vision-ia"
       ],
       "platforms": {
         "windows": false,
@@ -1067,6 +1239,9 @@
         "cecite",
         "malvoyance"
       ],
+      "usecases": [
+        "navigation-audio"
+      ],
       "platforms": {
         "windows": false,
         "macos": false,
@@ -1086,6 +1261,9 @@
       "description": "GPS audio qui décrit les rues et points d'intérêt à l'approche.",
       "handicaps": [
         "cecite"
+      ],
+      "usecases": [
+        "navigation-audio"
       ],
       "platforms": {
         "windows": false,
@@ -1107,6 +1285,9 @@
         "cecite",
         "malvoyance"
       ],
+      "usecases": [
+        "vision-ia"
+      ],
       "platforms": {
         "windows": false,
         "macos": false,
@@ -1125,6 +1306,9 @@
       "description": "Transcription instantanée des conversations en temps réel.",
       "handicaps": [
         "surdite"
+      ],
+      "usecases": [
+        "sous-titrage-live"
       ],
       "platforms": {
         "windows": false,
@@ -1145,6 +1329,9 @@
       "handicaps": [
         "surdite"
       ],
+      "usecases": [
+        "sous-titrage-live"
+      ],
       "platforms": {
         "windows": true,
         "macos": true,
@@ -1163,6 +1350,9 @@
       "description": "Appels téléphoniques sous-titrés, visio-interprétation en LSF et LPC.",
       "handicaps": [
         "surdite"
+      ],
+      "usecases": [
+        "appels-sous-titres"
       ],
       "platforms": {
         "windows": false,
@@ -1184,6 +1374,9 @@
       "handicaps": [
         "surdite"
       ],
+      "usecases": [
+        "sous-titrage-live"
+      ],
       "platforms": {
         "windows": true,
         "macos": true,
@@ -1203,6 +1396,9 @@
         "tsa",
         "dysphasie",
         "handicap-moteur"
+      ],
+      "usecases": [
+        "caa-pictogrammes"
       ],
       "platforms": {
         "windows": false,
@@ -1225,6 +1421,9 @@
         "tsa",
         "handicap-moteur"
       ],
+      "usecases": [
+        "caa-pictogrammes"
+      ],
       "platforms": {
         "windows": true,
         "macos": false,
@@ -1246,6 +1445,10 @@
         "tsa",
         "handicap-moteur"
       ],
+      "usecases": [
+        "caa-pictogrammes",
+        "commande-oculaire"
+      ],
       "platforms": {
         "windows": true,
         "macos": false,
@@ -1266,6 +1469,9 @@
         "tsa",
         "handicap-moteur",
         "dysphasie"
+      ],
+      "usecases": [
+        "caa-pictogrammes"
       ],
       "platforms": {
         "windows": true,
@@ -1289,6 +1495,9 @@
         "tsa",
         "handicap-moteur"
       ],
+      "usecases": [
+        "caa-pictogrammes"
+      ],
       "platforms": {
         "windows": false,
         "macos": false,
@@ -1311,6 +1520,10 @@
         "polyhandicap",
         "handicap-moteur"
       ],
+      "usecases": [
+        "caa-pictogrammes",
+        "cause-a-effet"
+      ],
       "platforms": {
         "windows": true,
         "macos": false,
@@ -1330,6 +1543,10 @@
       "handicaps": [
         "tsa",
         "dysphasie"
+      ],
+      "usecases": [
+        "caa-pictogrammes",
+        "planches-pictos"
       ],
       "platforms": {
         "windows": true,
@@ -1352,6 +1569,9 @@
         "tsa",
         "polyhandicap"
       ],
+      "usecases": [
+        "planches-pictos"
+      ],
       "platforms": {
         "windows": true,
         "macos": true,
@@ -1372,6 +1592,9 @@
         "tsa",
         "dysphasie",
         "polyhandicap"
+      ],
+      "usecases": [
+        "planches-pictos"
       ],
       "platforms": {
         "windows": true,
@@ -1395,6 +1618,9 @@
         "tsa",
         "dysphasie"
       ],
+      "usecases": [
+        "planches-pictos"
+      ],
       "platforms": {
         "windows": true,
         "macos": true,
@@ -1415,6 +1641,9 @@
         "tsa",
         "dysphasie",
         "handicap-moteur"
+      ],
+      "usecases": [
+        "caa-pictogrammes"
       ],
       "platforms": {
         "windows": true,
@@ -1438,6 +1667,10 @@
         "tsa",
         "handicap-moteur"
       ],
+      "usecases": [
+        "caa-pictogrammes",
+        "controle-environnement"
+      ],
       "platforms": {
         "windows": true,
         "macos": false,
@@ -1459,6 +1692,9 @@
         "tsa",
         "tdah"
       ],
+      "usecases": [
+        "routines-visuelles"
+      ],
       "platforms": {
         "windows": false,
         "macos": false,
@@ -1478,6 +1714,9 @@
       "handicaps": [
         "tsa",
         "dysphasie"
+      ],
+      "usecases": [
+        "planches-pictos"
       ],
       "platforms": {
         "windows": true,
@@ -1500,6 +1739,9 @@
         "handicap-moteur",
         "tsa"
       ],
+      "usecases": [
+        "caa-texte"
+      ],
       "platforms": {
         "windows": false,
         "macos": false,
@@ -1519,6 +1761,10 @@
       "handicaps": [
         "handicap-moteur",
         "polyhandicap"
+      ],
+      "usecases": [
+        "commande-oculaire",
+        "saisie-alternative"
       ],
       "platforms": {
         "windows": true,
@@ -1540,6 +1786,9 @@
       "handicaps": [
         "handicap-moteur"
       ],
+      "usecases": [
+        "souris-tete"
+      ],
       "platforms": {
         "windows": true,
         "macos": false,
@@ -1559,6 +1808,9 @@
       "description": "Souris contrôlée par les mouvements de tête.",
       "handicaps": [
         "handicap-moteur"
+      ],
+      "usecases": [
+        "souris-tete"
       ],
       "platforms": {
         "windows": true,
@@ -1580,6 +1832,9 @@
       "handicaps": [
         "handicap-moteur"
       ],
+      "usecases": [
+        "commande-oculaire"
+      ],
       "platforms": {
         "windows": true,
         "macos": false,
@@ -1599,6 +1854,9 @@
       "handicaps": [
         "handicap-moteur",
         "dyspraxie"
+      ],
+      "usecases": [
+        "saisie-alternative"
       ],
       "platforms": {
         "windows": true,
@@ -1621,6 +1879,9 @@
       "handicaps": [
         "handicap-moteur"
       ],
+      "usecases": [
+        "saisie-alternative"
+      ],
       "platforms": {
         "windows": true,
         "macos": false,
@@ -1641,6 +1902,9 @@
         "handicap-moteur",
         "malvoyance"
       ],
+      "usecases": [
+        "controle-environnement"
+      ],
       "platforms": {
         "windows": true,
         "macos": true,
@@ -1659,6 +1923,9 @@
       "handicaps": [
         "handicap-moteur",
         "polyhandicap"
+      ],
+      "usecases": [
+        "saisie-alternative"
       ],
       "platforms": {
         "windows": false,
@@ -1679,6 +1946,9 @@
       "handicaps": [
         "handicap-moteur"
       ],
+      "usecases": [
+        "exercices-adaptes"
+      ],
       "platforms": {
         "windows": true,
         "macos": false,
@@ -1697,6 +1967,9 @@
       "description": "Activités ludiques multimédia pour apprendre la relation cause à effet sur ordinateur.",
       "handicaps": [
         "polyhandicap"
+      ],
+      "usecases": [
+        "cause-a-effet"
       ],
       "platforms": {
         "windows": true,
@@ -1718,6 +1991,9 @@
       "handicaps": [
         "polyhandicap"
       ],
+      "usecases": [
+        "cause-a-effet"
+      ],
       "platforms": {
         "windows": true,
         "macos": false,
@@ -1737,6 +2013,10 @@
       "handicaps": [
         "dyspraxie",
         "dyslexie"
+      ],
+      "usecases": [
+        "adaptation-texte",
+        "exercices-adaptes"
       ],
       "platforms": {
         "windows": true,
@@ -1758,6 +2038,9 @@
       "handicaps": [
         "dyspraxie"
       ],
+      "usecases": [
+        "exercices-adaptes"
+      ],
       "platforms": {
         "windows": true,
         "macos": true,
@@ -1776,6 +2059,9 @@
       "description": "Base de plus de 1 200 exercices de français adaptés (cycles 2 et 3).",
       "handicaps": [
         "dyspraxie"
+      ],
+      "usecases": [
+        "exercices-adaptes"
       ],
       "platforms": {
         "windows": true,
@@ -1796,6 +2082,10 @@
       "handicaps": [
         "dyspraxie",
         "dyscalculie"
+      ],
+      "usecases": [
+        "exercices-adaptes",
+        "entrainement-nombres"
       ],
       "platforms": {
         "windows": true,
@@ -1818,6 +2108,9 @@
         "dyspraxie",
         "tdah"
       ],
+      "usecases": [
+        "agenda-scolaire"
+      ],
       "platforms": {
         "windows": true,
         "macos": true,
@@ -1837,6 +2130,9 @@
       "handicaps": [
         "dyscalculie",
         "dyspraxie"
+      ],
+      "usecases": [
+        "visualisation-maths"
       ],
       "platforms": {
         "windows": true,
@@ -1859,6 +2155,9 @@
         "dyscalculie",
         "dyspraxie"
       ],
+      "usecases": [
+        "calculatrice"
+      ],
       "platforms": {
         "windows": true,
         "macos": true,
@@ -1878,6 +2177,9 @@
       "description": "Entraînement adaptatif du sens des nombres, validé scientifiquement.",
       "handicaps": [
         "dyscalculie"
+      ],
+      "usecases": [
+        "entrainement-nombres"
       ],
       "platforms": {
         "windows": true,
@@ -1899,6 +2201,9 @@
       "handicaps": [
         "dyscalculie"
       ],
+      "usecases": [
+        "entrainement-nombres"
+      ],
       "platforms": {
         "windows": true,
         "macos": true,
@@ -1918,6 +2223,9 @@
       "handicaps": [
         "dyspraxie",
         "dyscalculie"
+      ],
+      "usecases": [
+        "ecriture-maths"
       ],
       "platforms": {
         "windows": false,
@@ -1939,6 +2247,9 @@
         "tdah",
         "tsa"
       ],
+      "usecases": [
+        "concentration"
+      ],
       "platforms": {
         "windows": false,
         "macos": false,
@@ -1959,6 +2270,10 @@
       "handicaps": [
         "tdah"
       ],
+      "usecases": [
+        "gestion-taches",
+        "suivi-habitudes"
+      ],
       "platforms": {
         "windows": true,
         "macos": true,
@@ -1977,6 +2292,9 @@
       "description": "Suivi d'habitudes et de routines avec notifications et statistiques.",
       "handicaps": [
         "tdah"
+      ],
+      "usecases": [
+        "suivi-habitudes"
       ],
       "platforms": {
         "windows": false,
@@ -1999,6 +2317,9 @@
       "handicaps": [
         "tdah"
       ],
+      "usecases": [
+        "concentration"
+      ],
       "platforms": {
         "windows": true,
         "macos": true,
@@ -2019,6 +2340,9 @@
       "handicaps": [
         "tdah"
       ],
+      "usecases": [
+        "gestion-taches"
+      ],
       "platforms": {
         "windows": true,
         "macos": true,
@@ -2037,6 +2361,9 @@
       "handicaps": [
         "tdah",
         "dyslexie"
+      ],
+      "usecases": [
+        "cartes-mentales"
       ],
       "platforms": {
         "windows": true,
@@ -2060,6 +2387,9 @@
         "tdah",
         "dyslexie"
       ],
+      "usecases": [
+        "transcription"
+      ],
       "platforms": {
         "windows": true,
         "macos": true,
@@ -2081,6 +2411,9 @@
         "surdite",
         "tdah"
       ],
+      "usecases": [
+        "notes-audio"
+      ],
       "platforms": {
         "windows": true,
         "macos": true,
@@ -2099,6 +2432,9 @@
       "description": "Cahiers numériques manuscrits avec mise en page libre et recherche.",
       "handicaps": [
         "dyspraxie"
+      ],
+      "usecases": [
+        "notes-manuscrites"
       ],
       "platforms": {
         "windows": false,

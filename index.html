@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La Panoplie — outils d'assistance libres et multi-OS</title>
+<meta name="description" content="L'annuaire vivant des outils numériques d'assistance : filtres par handicap, système et licence, et matrice des manques à combler.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header>
+  <h1>La Panoplie</h1>
+  <p class="tagline">Des outils numériques libres et multi-OS pour les personnes en situation de handicap, leurs familles et les professionnels.</p>
+</header>
+<form id="filters" role="search" aria-label="Filtrer les outils">
+  <label>Recherche <input type="search" id="q" placeholder="Nom, mot-clé..."></label>
+  <label>Handicap
+    <select id="handicap"><option value="">Tous</option></select>
+  </label>
+  <label>Catégorie
+    <select id="category"><option value="">Toutes</option></select>
+  </label>
+  <label>Sur l'OS
+    <select id="os">
+      <option value="">Tous</option>
+      <option value="windows">Windows</option>
+      <option value="macos">macOS</option>
+      <option value="linux">Linux</option>
+      <option value="ios">iOS</option>
+      <option value="android">Android</option>
+    </select>
+  </label>
+  <label>Licence
+    <select id="oss">
+      <option value="">Toutes</option>
+      <option value="libre">Open source</option>
+      <option value="propriétaire">Propriétaire</option>
+    </select>
+  </label>
+</form>
+<p id="count" aria-live="polite"></p>
+<main id="grid" aria-busy="true"><p>Chargement des fiches...</p></main>
+<footer>
+  <p>Un outil manque ? Une case vide de la matrice vous intrigue ? Ouvrez une issue sur <a href="https://github.com/La-panoplie/annuaire/issues">GitHub</a>.</p>
+  <p>Code MIT · Données CC BY-SA 4.0 · Projet communautaire La Panoplie</p>
+</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>

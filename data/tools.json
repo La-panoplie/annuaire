@@ -1,0 +1,219 @@
+{
+  "schema_version": 1,
+  "tools": [
+    {
+      "slug": "nvda",
+      "name": "NVDA",
+      "category": "vision",
+      "description": "Lecteur d'écran (voix de synthèse et braille) pour Windows.",
+      "handicaps": [
+        "cecite",
+        "malvoyance"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": false,
+        "linux": false,
+        "ios": false,
+        "android": false
+      },
+      "openSource": true,
+      "license": "GPL-2.0",
+      "price": "gratuit",
+      "website": "https://www.nvaccess.org/",
+      "notes": "Manque : pas de version macOS ou Linux ; voir Orca (Linux) et VoiceOver (intégré macOS)."
+    },
+    {
+      "slug": "orca",
+      "name": "Orca",
+      "category": "vision",
+      "description": "Lecteur d'écran pour Linux (voix de synthèse et braille).",
+      "handicaps": [
+        "cecite",
+        "malvoyance"
+      ],
+      "platforms": {
+        "windows": false,
+        "macos": false,
+        "linux": true,
+        "ios": false,
+        "android": false
+      },
+      "openSource": true,
+      "license": "LGPL",
+      "price": "gratuit",
+      "website": "https://wiki.gnome.org/Projects/Orca",
+      "notes": "Manque : pas de version Windows ni macOS."
+    },
+    {
+      "slug": "balabolka",
+      "name": "Balabolka",
+      "category": "lecture",
+      "description": "Lit à voix haute tout type de document, ajuste voix et vitesse, exporte en MP3.",
+      "handicaps": [
+        "dyslexie",
+        "malvoyance",
+        "cecite"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": false,
+        "linux": false,
+        "ios": false,
+        "android": false
+      },
+      "openSource": false,
+      "price": "gratuit (usage personnel)",
+      "website": "http://www.cross-plus-a.com/balabolka.htm",
+      "notes": "Manque : Windows uniquement, et code propriétaire : cible potentielle d'une alternative libre multi-OS."
+    },
+    {
+      "slug": "grammalecte",
+      "name": "Grammalecte",
+      "category": "ecriture",
+      "description": "Correcteur typographique et grammatical du français, sous forme d'extension LibreOffice, Firefox et autre.",
+      "handicaps": [
+        "dysorthographie",
+        "dyslexie"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": true,
+        "linux": true,
+        "ios": false,
+        "android": false
+      },
+      "openSource": true,
+      "price": "gratuit",
+      "website": "https://grammalecte.net/",
+      "notes": "Manque : pas de version mobile native."
+    },
+    {
+      "slug": "thorium-reader",
+      "name": "Thorium Reader",
+      "category": "lecture",
+      "description": "Lecture de livres numériques EPUB, PDF et audio avec synthèse vocale et réglages typographiques.",
+      "handicaps": [
+        "dyslexie",
+        "malvoyance",
+        "cecite"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": true,
+        "linux": true,
+        "ios": true,
+        "android": false
+      },
+      "openSource": true,
+      "license": "BSD-3-Clause",
+      "price": "gratuit",
+      "website": "https://www.edrlab.org/software/thorium-reader/",
+      "notes": "Manque : Android."
+    },
+    {
+      "slug": "phono-writer",
+      "name": "PhonoWriter",
+      "category": "ecriture",
+      "description": "Clavier d'aide à l'écriture avec prédiction de mots classique, phonétique, floue et pictographique.",
+      "handicaps": [
+        "dysorthographie",
+        "dyslexie"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": false,
+        "linux": false,
+        "ios": false,
+        "android": false
+      },
+      "openSource": false,
+      "price": "gratuit",
+      "notes": "Manque emblématique : Windows uniquement et code propriétaire. C'est la cible du premier outil de La Panoplie : une prédiction de mots française, libre et multi-OS."
+    },
+    {
+      "slug": "opendyslexic",
+      "name": "OpenDyslexic",
+      "category": "polices",
+      "description": "Police à lettres lestées réduisant les confusions et rotations visuelles des lettres.",
+      "handicaps": [
+        "dyslexie"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": true,
+        "linux": true,
+        "ios": true,
+        "android": true
+      },
+      "openSource": true,
+      "license": "OFL",
+      "price": "gratuit",
+      "website": "https://github.com/antijingoist/opendyslexic"
+    },
+    {
+      "slug": "optikey",
+      "name": "OptiKey",
+      "category": "moteur",
+      "description": "Clavier virtuel complet piloté au regard, compatible les oculomètres courants.",
+      "handicaps": [
+        "handicap-moteur",
+        "polyhandicap"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": false,
+        "linux": false,
+        "ios": false,
+        "android": false
+      },
+      "openSource": true,
+      "price": "gratuit",
+      "website": "https://github.com/OptiKey/OptiKey",
+      "notes": "Manque : pas d'équivalent libre sur macOS et Linux."
+    },
+    {
+      "slug": "cboard",
+      "name": "Cboard",
+      "category": "caa",
+      "description": "Communication alternative et augmentée sur le web et mobile : tableaux de symboles avec synthèse vocale.",
+      "handicaps": [
+        "tsa",
+        "handicap-moteur",
+        "dysphasie"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": true,
+        "linux": true,
+        "ios": true,
+        "android": true
+      },
+      "openSource": true,
+      "license": "GPL-3.0",
+      "price": "gratuit (achats intégrés sur iOS)",
+      "website": "https://www.cboard.io/",
+      "notes": "Fonctionne aussi comme application web dans le navigateur."
+    },
+    {
+      "slug": "rogervoice",
+      "name": "RogerVoice",
+      "category": "audition",
+      "description": "Appels téléphoniques sous-titrés et visio-interprétation en LSF et LPC.",
+      "handicaps": [
+        "surdite"
+      ],
+      "platforms": {
+        "windows": false,
+        "macos": false,
+        "linux": false,
+        "ios": true,
+        "android": true
+      },
+      "openSource": false,
+      "price": "freemium",
+      "website": "https://www.rogervoice.com/",
+      "notes": "Manque : pas d'alternative libre connue sur ce créneau."
+    }
+  ]
+}

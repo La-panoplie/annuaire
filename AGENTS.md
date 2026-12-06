@@ -6,6 +6,7 @@
 
 - **Mission** : annuaire vivant des outils d'assistance numérique + matrice des manques (chaque case vide OS x open-source = une issue) + fabrique d'outils libres multi-OS en Rust.
 - **Ce dépôt** (`annuaire`) : les données et le site. Les outils développés vivent dans des dépôts séparés de l'organisation.
+- Le site est aussi servi à la racine `https://la-panoplie.github.io/` via une copie statique dans le dépôt `La-panoplie.github.io` (ADR-009) : après toute modification de `index.html`, `assets/` ou `data/`, resynchroniser ces fichiers dans ce dépôt.
 
 ## Règles non négociables
 

@@ -26,13 +26,15 @@
 
 ## Travailler sur data/tools.json
 
-- Respecter le schéma et les **vocabulaires contrôlés** de `data/schema.md` (catégories, handicaps).
+- Respecter le schéma et les **vocabulaires contrôlés** de `data/schema.md` (catégories, handicaps, besoins).
 - Une fiche = un seul outil, avec des informations **vérifiables** (site officiel, licence).
+- Chaque fiche porte **1 à 3 `usecases`** du vocabulaire contrôlé des besoins : deux outils partageant un `usecase` sont des **alternatives** entre eux. C'est ainsi qu'on identifie les doublons fonctionnels, sans jamais les supprimer : on documente qui sert à quoi.
 - La couverture OS reflète ce qui **existe réellement**, pas ce qui est prévu par l'éditeur. En cas de doute : marquer « à confirmer » dans `notes` et chercher/ouvrir une issue.
 - Ne jamais supprimer une fiche sans en avoir discuté dans une issue.
 - **Valider le JSON avant tout commit** (le site casse sinon silencieusement).
-- Après toute modification de données, vérifier le site : recherche, filtres (handicap, catégorie, OS, licence), compteur de résultats.
+- Après toute modification de données, vérifier le site : recherche, filtres (handicap, catégorie, besoin, OS, licence), compteur de résultats.
 - Les notes de type « Manque : ... » alimentent la matrice : les formuler précisément (quel OS, quel statut open-source).
+- Un besoin (`usecase`) sans aucun outil libre multi-OS est un **manque prioritaire** pour la fabrique d'outils : le signaler dans l'issue correspondante.
 
 ## Travailler sur le site
 

@@ -20,7 +20,7 @@
 
 ## ADR-004 — Premier outil : prédicteur de mots française
 
-**Décision.** La fabrique d'outils démarre par un prédicteur de mots français libre et multi-OS (modules classique, phonétique, floue, pictographique), alternative à PhonoWriter (Windows uniquement).
+**Décision.** La fabrique d'outils démarre par un prédicteur de mots français libre et multi-OS (modules classique, phonétique, floue, pictographique), alternative à Phono Writer (Windows uniquement).
 
 **Conséquences.** Architecture prévue : un crate Rust noyau + des frontaux. Vérifier les licences des lexiques français avant la première ligne de code.
 
@@ -29,3 +29,9 @@
 **Décision.** L'annuaire est du HTML/CSS/JS vanilla, sans framework ni étape de build.
 
 **Conséquences.** Contribution triviale, hébergement gratuit sur GitHub Pages, maintenance minimale. À réévaluer si des besoins réels (recherche floue côté serveur, i18n) apparaissent.
+
+## ADR-006 — Champ `usecases` pour identifier les outils équivalents
+
+**Décision.** Chaque fiche porte 1 à 3 `usecases` issus d'un vocabulaire contrôlé de 37 besoins (documenté dans `data/schema.md`). Le site expose un filtre « Besoin » qui liste ensemble tous les outils couvrant un même besoin.
+
+**Conséquences.** Les « doublons » deviennent des **alternatives explicites** : on ne supprime jamais un outil parce qu'un autre fait la même chose, on documente leurs besoins communs. Le vocabulaire ne grandit que par ajout d'une entrée dans `schema.md` (jamais de slug libre dans les fiches). Un besoin sans aucun outil libre multi-OS est un manque prioritaire pour la fabrique d'outils, ce qui affine la matrice des manques : on distingue désormais un besoin non couvert d'un besoin déjà couvert ailleurs.

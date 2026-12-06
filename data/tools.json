@@ -18,32 +18,10 @@
         "android": false
       },
       "openSource": true,
-      "license": "GPL-2.0",
       "price": "gratuit",
+      "license": "GPL-2.0",
       "website": "https://www.nvaccess.org/",
       "notes": "Manque : pas de version macOS ou Linux ; voir Orca (Linux) et VoiceOver (intégré macOS)."
-    },
-    {
-      "slug": "orca",
-      "name": "Orca",
-      "category": "vision",
-      "description": "Lecteur d'écran pour Linux (voix de synthèse et braille).",
-      "handicaps": [
-        "cecite",
-        "malvoyance"
-      ],
-      "platforms": {
-        "windows": false,
-        "macos": false,
-        "linux": true,
-        "ios": false,
-        "android": false
-      },
-      "openSource": true,
-      "license": "LGPL",
-      "price": "gratuit",
-      "website": "https://wiki.gnome.org/Projects/Orca",
-      "notes": "Manque : pas de version Windows ni macOS."
     },
     {
       "slug": "balabolka",
@@ -65,28 +43,27 @@
       "openSource": false,
       "price": "gratuit (usage personnel)",
       "website": "http://www.cross-plus-a.com/balabolka.htm",
-      "notes": "Manque : Windows uniquement, et code propriétaire : cible potentielle d'une alternative libre multi-OS."
+      "notes": "Manque : Windows uniquement, code propriétaire."
     },
     {
-      "slug": "grammalecte",
-      "name": "Grammalecte",
-      "category": "ecriture",
-      "description": "Correcteur typographique et grammatical du français, sous forme d'extension LibreOffice, Firefox et autre.",
+      "slug": "lecteur-immersif",
+      "name": "Lecteur immersif (Microsoft)",
+      "category": "lecture",
+      "description": "Lecture vocalisée avec espacement des lettres, surlignage des syllabes, isolement des lignes, intégré à Edge, Word et OneNote.",
       "handicaps": [
-        "dysorthographie",
-        "dyslexie"
+        "dyslexie",
+        "dysphasie"
       ],
       "platforms": {
         "windows": true,
         "macos": true,
         "linux": true,
-        "ios": false,
-        "android": false
+        "ios": true,
+        "android": true
       },
-      "openSource": true,
-      "price": "gratuit",
-      "website": "https://grammalecte.net/",
-      "notes": "Manque : pas de version mobile native."
+      "openSource": false,
+      "price": "gratuit (intégré)",
+      "notes": "Fonctionne via les applications Microsoft et le navigateur Edge. Couverture mobile à confirmer selon les apps."
     },
     {
       "slug": "thorium-reader",
@@ -106,10 +83,473 @@
         "android": false
       },
       "openSource": true,
-      "license": "BSD-3-Clause",
       "price": "gratuit",
+      "license": "BSD-3-Clause",
       "website": "https://www.edrlab.org/software/thorium-reader/",
       "notes": "Manque : Android."
+    },
+    {
+      "slug": "lirecouleur",
+      "name": "LireCouleur",
+      "category": "lecture",
+      "description": "Colore les graphèmes, segmente en syllabes et adapte visuellement les textes (extension LibreOffice et version web).",
+      "handicaps": [
+        "dyslexie"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": true,
+        "linux": true,
+        "ios": false,
+        "android": false
+      },
+      "openSource": false,
+      "price": "gratuit"
+    },
+    {
+      "slug": "studys",
+      "name": "Studys (FusoFrance)",
+      "category": "lecture",
+      "description": "Palette d'outils dans Word : synthèse vocale, coloration des syllabes, adaptation des supports scolaires.",
+      "handicaps": [
+        "dyslexie",
+        "dysorthographie"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": false,
+        "linux": false,
+        "ios": false,
+        "android": false
+      },
+      "openSource": false,
+      "price": "gratuit",
+      "notes": "Manque : Windows uniquement (Word)."
+    },
+    {
+      "slug": "sprintplus",
+      "name": "SprintPlus",
+      "category": "lecture",
+      "description": "Suite lecture et écriture avec surlignage, synthèse vocale et outils pédagogiques.",
+      "handicaps": [
+        "dyslexie",
+        "dyspraxie"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": false,
+        "linux": false,
+        "ios": false,
+        "android": false
+      },
+      "openSource": false,
+      "price": "payant",
+      "website": "https://www.sprintplus.be",
+      "notes": "Manque : Windows uniquement, propriétaire."
+    },
+    {
+      "slug": "medialexie",
+      "name": "Médialexie",
+      "category": "lecture",
+      "description": "Suite complète de compensation : lecture, écriture, organisation.",
+      "handicaps": [
+        "dyslexie",
+        "dyspraxie",
+        "tdah"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": false,
+        "linux": false,
+        "ios": false,
+        "android": false
+      },
+      "openSource": false,
+      "price": "payant",
+      "notes": "Manque : Windows uniquement, propriétaire."
+    },
+    {
+      "slug": "cantoo-scribe",
+      "name": "Cantoo Scribe (ex Adèle Team)",
+      "category": "ecriture",
+      "description": "Plus de 30 outils personnalisables dans Word pour lire et écrire plus facilement.",
+      "handicaps": [
+        "dyslexie",
+        "dysorthographie"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": false,
+        "linux": false,
+        "ios": false,
+        "android": false
+      },
+      "openSource": false,
+      "price": "payant",
+      "notes": "Manque : Windows uniquement (Word), propriétaire."
+    },
+    {
+      "slug": "dys-vocal",
+      "name": "Dys-Vocal",
+      "category": "lecture",
+      "description": "Suite Windows : mise en forme du texte, synthèse vocale avec suivi, dictée vocale, prédiction de mots, OCR.",
+      "handicaps": [
+        "dyslexie",
+        "dyspraxie"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": false,
+        "linux": false,
+        "ios": false,
+        "android": false
+      },
+      "openSource": false,
+      "price": "gratuit",
+      "website": "https://www.dyslogiciel.fr",
+      "notes": "Manque : Windows uniquement, code propriétaire : cible potentielle d'une alternative libre."
+    },
+    {
+      "slug": "naturalreader",
+      "name": "NaturalReader",
+      "category": "lecture",
+      "description": "Lecture vocale de documents et de pages web.",
+      "handicaps": [
+        "dyslexie",
+        "malvoyance"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": true,
+        "linux": true,
+        "ios": true,
+        "android": true
+      },
+      "openSource": false,
+      "price": "freemium",
+      "website": "https://www.naturalreaders.com"
+    },
+    {
+      "slug": "voice-dream-reader",
+      "name": "Voice Dream Reader",
+      "category": "lecture",
+      "description": "Lecture vocale avancée sur iOS avec polices et réglages adaptés aux dys.",
+      "handicaps": [
+        "dyslexie"
+      ],
+      "platforms": {
+        "windows": false,
+        "macos": false,
+        "linux": false,
+        "ios": true,
+        "android": false
+      },
+      "openSource": false,
+      "price": "payant",
+      "website": "https://voicedream.com",
+      "notes": "Manque : iOS uniquement, propriétaire."
+    },
+    {
+      "slug": "speechify",
+      "name": "Speechify",
+      "category": "lecture",
+      "description": "Lecture vocale IA de documents, PDF et pages web.",
+      "handicaps": [
+        "dyslexie",
+        "tdah"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": true,
+        "linux": true,
+        "ios": true,
+        "android": true
+      },
+      "openSource": false,
+      "price": "freemium",
+      "website": "https://speechify.com"
+    },
+    {
+      "slug": "claroread",
+      "name": "ClaroRead",
+      "category": "lecture",
+      "description": "Aide à la lecture et à l'écriture : lecture à voix haute, surlignage, confort visuel.",
+      "handicaps": [
+        "dyslexie"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": true,
+        "linux": false,
+        "ios": false,
+        "android": false
+      },
+      "openSource": false,
+      "price": "payant",
+      "website": "https://www.clarosoftware.com",
+      "notes": "Version iOS séparée (ClaroSpeak)."
+    },
+    {
+      "slug": "read-and-write",
+      "name": "Read&Write (Texthelp)",
+      "category": "lecture",
+      "description": "Barre d'outils de lecture et d'écriture avec prédiction de mots et dictionnaires.",
+      "handicaps": [
+        "dyslexie",
+        "dysphasie"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": true,
+        "linux": true,
+        "ios": true,
+        "android": true
+      },
+      "openSource": false,
+      "price": "payant",
+      "website": "https://www.texthelp.com"
+    },
+    {
+      "slug": "kurzweil-3000",
+      "name": "Kurzweil 3000",
+      "category": "lecture",
+      "description": "Suite complète de lecture, écriture et passation d'examens adaptée.",
+      "handicaps": [
+        "dyslexie",
+        "dysorthographie"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": true,
+        "linux": false,
+        "ios": false,
+        "android": false
+      },
+      "openSource": false,
+      "price": "payant",
+      "website": "https://www.kurzweil3000.com",
+      "notes": "Couverture OS à confirmer selon les versions."
+    },
+    {
+      "slug": "mode-lecture-firefox",
+      "name": "Mode lecture de Firefox",
+      "category": "lecture",
+      "description": "Simplifie l'affichage des pages web avec lecture à voix haute intégrée.",
+      "handicaps": [
+        "dyslexie",
+        "tdah"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": true,
+        "linux": true,
+        "ios": true,
+        "android": true
+      },
+      "openSource": true,
+      "price": "gratuit",
+      "notes": "Intégré au navigateur Firefox (libre)."
+    },
+    {
+      "slug": "dspeech",
+      "name": "DSpeech",
+      "category": "lecture",
+      "description": "Lecture vocale et conversion de texte en fichier audio MP3.",
+      "handicaps": [
+        "dyslexie",
+        "malvoyance"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": false,
+        "linux": false,
+        "ios": false,
+        "android": false
+      },
+      "openSource": false,
+      "price": "gratuit",
+      "notes": "Manque : Windows uniquement."
+    },
+    {
+      "slug": "voxoofox",
+      "name": "VoxOoFox",
+      "category": "lecture",
+      "description": "Lecture vocale multilingue de documents avec export MP3.",
+      "handicaps": [
+        "dyslexie"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": false,
+        "linux": false,
+        "ios": false,
+        "android": false
+      },
+      "openSource": false,
+      "price": "gratuit",
+      "notes": "Manque : Windows uniquement."
+    },
+    {
+      "slug": "cpen-reader",
+      "name": "C-Pen Reader",
+      "category": "lecture",
+      "description": "Stylo scanner qui lit le texte imprimé à voix haute (matériel autonome).",
+      "handicaps": [
+        "dyslexie",
+        "malvoyance"
+      ],
+      "platforms": {
+        "windows": false,
+        "macos": false,
+        "linux": false,
+        "ios": false,
+        "android": false
+      },
+      "openSource": false,
+      "price": "payant (matériel)",
+      "notes": "Matériel autonome : ne s'installe pas sur un OS."
+    },
+    {
+      "slug": "antidote",
+      "name": "Antidote",
+      "category": "ecriture",
+      "description": "Correcteur avancé de français : grammaire, orthographe, style.",
+      "handicaps": [
+        "dysorthographie"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": true,
+        "linux": false,
+        "ios": false,
+        "android": false
+      },
+      "openSource": false,
+      "price": "payant",
+      "website": "https://www.druide.com",
+      "notes": "Manque : pas de version Linux native ; Antidote Web en complément."
+    },
+    {
+      "slug": "cordial",
+      "name": "Cordial",
+      "category": "ecriture",
+      "description": "Correcteur orthographique et grammatical français.",
+      "handicaps": [
+        "dysorthographie"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": false,
+        "linux": false,
+        "ios": false,
+        "android": false
+      },
+      "openSource": false,
+      "price": "payant",
+      "notes": "Manque : Windows uniquement."
+    },
+    {
+      "slug": "languagetool",
+      "name": "LanguageTool",
+      "category": "ecriture",
+      "description": "Correcteur grammatical et orthographique multilingue, en ligne et intégrable.",
+      "handicaps": [
+        "dysorthographie"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": true,
+        "linux": true,
+        "ios": true,
+        "android": true
+      },
+      "openSource": true,
+      "price": "freemium",
+      "license": "LGPL",
+      "website": "https://languagetool.org",
+      "notes": "Version libre auto-hébergeable ; applications mobiles avec clavier."
+    },
+    {
+      "slug": "grammalecte",
+      "name": "Grammalecte",
+      "category": "ecriture",
+      "description": "Correcteur typographique et grammatical du français (LibreOffice, Firefox, Thunderbird).",
+      "handicaps": [
+        "dysorthographie",
+        "dyslexie"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": true,
+        "linux": true,
+        "ios": false,
+        "android": false
+      },
+      "openSource": true,
+      "price": "gratuit",
+      "website": "https://grammalecte.net",
+      "notes": "Manque : pas de version mobile native."
+    },
+    {
+      "slug": "scribens",
+      "name": "Scribens",
+      "category": "ecriture",
+      "description": "Correcteur d'orthographe et de style en ligne.",
+      "handicaps": [
+        "dysorthographie"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": true,
+        "linux": true,
+        "ios": false,
+        "android": false
+      },
+      "openSource": false,
+      "price": "freemium",
+      "website": "https://www.scribens.fr"
+    },
+    {
+      "slug": "ghotit",
+      "name": "Ghotit",
+      "category": "ecriture",
+      "description": "Correcteur conçu pour les dys : erreurs phonétiques, homophones, mots collés.",
+      "handicaps": [
+        "dyslexie",
+        "dysorthographie"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": true,
+        "linux": true,
+        "ios": false,
+        "android": false
+      },
+      "openSource": false,
+      "price": "payant",
+      "website": "https://www.ghotit.com",
+      "notes": "Fonctionne aussi dans le navigateur ; pas de version mobile native."
+    },
+    {
+      "slug": "wordq",
+      "name": "WordQ",
+      "category": "ecriture",
+      "description": "Prédiction de mots, reformulation et lecture vocale pour soutenir la rédaction.",
+      "handicaps": [
+        "dyslexie",
+        "dysphasie"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": true,
+        "linux": false,
+        "ios": true,
+        "android": false
+      },
+      "openSource": false,
+      "price": "payant",
+      "website": "https://www.wordq.com",
+      "notes": "Couverture OS à confirmer selon les versions (iWordQ sur iPad)."
     },
     {
       "slug": "phono-writer",
@@ -132,6 +572,192 @@
       "notes": "Manque emblématique : Windows uniquement et code propriétaire. C'est la cible du premier outil de La Panoplie : une prédiction de mots française, libre et multi-OS."
     },
     {
+      "slug": "dicom",
+      "name": "Dicom",
+      "category": "ecriture",
+      "description": "Prédiction de mots en surcouche de tout logiciel Windows, avec vocalisation.",
+      "handicaps": [
+        "dysorthographie",
+        "handicap-moteur"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": false,
+        "linux": false,
+        "ios": false,
+        "android": false
+      },
+      "openSource": false,
+      "price": "gratuit",
+      "notes": "Manque : Windows uniquement."
+    },
+    {
+      "slug": "co-writer",
+      "name": "Co:Writer",
+      "category": "ecriture",
+      "description": "Prédiction de mots et de phrases entières basée sur le contexte et le style d'écriture.",
+      "handicaps": [
+        "dyslexie",
+        "dysorthographie",
+        "tsa"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": true,
+        "linux": true,
+        "ios": true,
+        "android": true
+      },
+      "openSource": false,
+      "price": "payant",
+      "website": "https://www.donjohnston.com"
+    },
+    {
+      "slug": "snap-and-read",
+      "name": "Snap&Read",
+      "category": "ecriture",
+      "description": "Traduit le langage complexe en langage simple et lit à voix haute tout niveau de texte.",
+      "handicaps": [
+        "dyslexie",
+        "dysphasie"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": true,
+        "linux": true,
+        "ios": true,
+        "android": true
+      },
+      "openSource": false,
+      "price": "payant",
+      "website": "https://www.donjohnston.com"
+    },
+    {
+      "slug": "clicker-8",
+      "name": "Clicker 8",
+      "category": "ecriture",
+      "description": "Traitement de texte à soutien pédagogique : prédiction de mots, images, grilles de mots.",
+      "handicaps": [
+        "dyslexie",
+        "dyspraxie",
+        "tsa"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": true,
+        "linux": false,
+        "ios": true,
+        "android": false
+      },
+      "openSource": false,
+      "price": "payant",
+      "website": "https://www.cricksoft.com",
+      "notes": "Clicker Writer sur iPad."
+    },
+    {
+      "slug": "dragon",
+      "name": "Dragon (Nuance)",
+      "category": "dictee",
+      "description": "Dictée vocale professionnelle de haute précision.",
+      "handicaps": [
+        "dysorthographie",
+        "dyspraxie",
+        "handicap-moteur"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": false,
+        "linux": false,
+        "ios": false,
+        "android": false
+      },
+      "openSource": false,
+      "price": "payant",
+      "website": "https://www.nuance.com",
+      "notes": "Manque : Dragon pour Mac abandonné ; Dragon Anywhere (mobile) non disponible en français."
+    },
+    {
+      "slug": "dictee-windows",
+      "name": "Dictée vocale Windows (Win+H)",
+      "category": "dictee",
+      "description": "Saisie de texte à la voix intégrée à Windows.",
+      "handicaps": [
+        "dysorthographie",
+        "handicap-moteur"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": false,
+        "linux": false,
+        "ios": false,
+        "android": false
+      },
+      "openSource": false,
+      "price": "gratuit (intégré)"
+    },
+    {
+      "slug": "dictee-google",
+      "name": "Dictée Google Docs et Gboard",
+      "category": "dictee",
+      "description": "Saisie vocale gratuite dans Google Docs et le clavier Gboard.",
+      "handicaps": [
+        "dyslexie",
+        "dysorthographie",
+        "handicap-moteur"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": true,
+        "linux": true,
+        "ios": true,
+        "android": true
+      },
+      "openSource": false,
+      "price": "gratuit"
+    },
+    {
+      "slug": "whisper",
+      "name": "Whisper (OpenAI)",
+      "category": "dictee",
+      "description": "Transcription audio de haute qualité, exécutable en local.",
+      "handicaps": [
+        "surdite",
+        "dyslexie",
+        "handicap-moteur"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": true,
+        "linux": true,
+        "ios": true,
+        "android": true
+      },
+      "openSource": true,
+      "price": "gratuit",
+      "license": "MIT",
+      "website": "https://github.com/openai/whisper",
+      "notes": "Dérivés (whisper.cpp, apps) disponibles sur toutes les plateformes."
+    },
+    {
+      "slug": "speechnotes",
+      "name": "SpeechNotes",
+      "category": "dictee",
+      "description": "Éditeur en ligne de dictée vocale avec ponctuation par commandes vocales.",
+      "handicaps": [
+        "dysorthographie"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": true,
+        "linux": true,
+        "ios": false,
+        "android": true
+      },
+      "openSource": false,
+      "price": "gratuit",
+      "website": "https://speechnotes.io"
+    },
+    {
       "slug": "opendyslexic",
       "name": "OpenDyslexic",
       "category": "polices",
@@ -147,9 +773,743 @@
         "android": true
       },
       "openSource": true,
-      "license": "OFL",
       "price": "gratuit",
+      "license": "OFL",
       "website": "https://github.com/antijingoist/opendyslexic"
+    },
+    {
+      "slug": "andika",
+      "name": "Andika (SIL)",
+      "category": "polices",
+      "description": "Police conçue pour l'apprentissage de la lecture, lettres très distinctes.",
+      "handicaps": [
+        "dyslexie"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": true,
+        "linux": true,
+        "ios": true,
+        "android": true
+      },
+      "openSource": true,
+      "price": "gratuit",
+      "license": "OFL",
+      "website": "https://software.sil.org/andika",
+      "notes": "Installation sur mobile via apps de polices tierces."
+    },
+    {
+      "slug": "atkinson-hyperlegible",
+      "name": "Atkinson Hyperlegible",
+      "category": "polices",
+      "description": "Police haute lisibilité, lettres et chiffres faciles à distinguer.",
+      "handicaps": [
+        "malvoyance",
+        "dyslexie"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": true,
+        "linux": true,
+        "ios": true,
+        "android": true
+      },
+      "openSource": true,
+      "price": "gratuit",
+      "license": "licence ouverte (Braille Institute)",
+      "website": "https://www.brailleinstitute.org/freefont"
+    },
+    {
+      "slug": "dyslexie-font",
+      "name": "Dyslexie (police)",
+      "category": "polices",
+      "description": "Police spécialement dessinée pour les lecteurs dyslexiques.",
+      "handicaps": [
+        "dyslexie"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": true,
+        "linux": true,
+        "ios": true,
+        "android": true
+      },
+      "openSource": false,
+      "price": "payant",
+      "website": "https://www.dyslexiefont.com",
+      "notes": "Alternative libre : OpenDyslexic."
+    },
+    {
+      "slug": "orca",
+      "name": "Orca",
+      "category": "vision",
+      "description": "Lecteur d'écran pour Linux (voix de synthèse et braille).",
+      "handicaps": [
+        "cecite",
+        "malvoyance"
+      ],
+      "platforms": {
+        "windows": false,
+        "macos": false,
+        "linux": true,
+        "ios": false,
+        "android": false
+      },
+      "openSource": true,
+      "price": "gratuit",
+      "license": "LGPL",
+      "website": "https://wiki.gnome.org/Projects/Orca",
+      "notes": "Manque : pas de version Windows ni macOS."
+    },
+    {
+      "slug": "jaws",
+      "name": "JAWS",
+      "category": "vision",
+      "description": "Lecteur d'écran professionnel pour Windows.",
+      "handicaps": [
+        "cecite"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": false,
+        "linux": false,
+        "ios": false,
+        "android": false
+      },
+      "openSource": false,
+      "price": "payant",
+      "website": "https://www.freedomscientific.com",
+      "notes": "Alternative libre : NVDA."
+    },
+    {
+      "slug": "voiceover",
+      "name": "VoiceOver",
+      "category": "vision",
+      "description": "Lecteur d'écran intégré à macOS et iOS.",
+      "handicaps": [
+        "cecite",
+        "malvoyance"
+      ],
+      "platforms": {
+        "windows": false,
+        "macos": true,
+        "linux": false,
+        "ios": true,
+        "android": false
+      },
+      "openSource": false,
+      "price": "gratuit (intégré)"
+    },
+    {
+      "slug": "talkback",
+      "name": "TalkBack",
+      "category": "vision",
+      "description": "Lecteur d'écran d'Android.",
+      "handicaps": [
+        "cecite"
+      ],
+      "platforms": {
+        "windows": false,
+        "macos": false,
+        "linux": false,
+        "ios": false,
+        "android": true
+      },
+      "openSource": false,
+      "price": "gratuit (intégré)",
+      "notes": "Base partiellement ouverte (AOSP)."
+    },
+    {
+      "slug": "zoomtext",
+      "name": "ZoomText",
+      "category": "vision",
+      "description": "Agrandisseur d'écran couplé à un lecteur.",
+      "handicaps": [
+        "malvoyance"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": false,
+        "linux": false,
+        "ios": false,
+        "android": false
+      },
+      "openSource": false,
+      "price": "payant",
+      "website": "https://www.freedomscientific.com",
+      "notes": "Manque : Windows uniquement. Loupe intégrée sur les autres OS."
+    },
+    {
+      "slug": "loupe-integree",
+      "name": "Loupe Windows et zoom macOS",
+      "category": "vision",
+      "description": "Agrandissement de l'écran intégré au système.",
+      "handicaps": [
+        "malvoyance"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": true,
+        "linux": false,
+        "ios": false,
+        "android": false
+      },
+      "openSource": false,
+      "price": "gratuit (intégré)",
+      "notes": "Android : agrandissement intégré ; iOS : Zoom intégré."
+    },
+    {
+      "slug": "brltty",
+      "name": "BRLTTY",
+      "category": "vision",
+      "description": "Pilotage des plages braille.",
+      "handicaps": [
+        "cecite"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": false,
+        "linux": true,
+        "ios": false,
+        "android": false
+      },
+      "openSource": true,
+      "price": "gratuit",
+      "license": "GPL",
+      "website": "https://brltty.com",
+      "notes": "Manque : pas de build macOS officiel."
+    },
+    {
+      "slug": "liblouis",
+      "name": "Liblouis",
+      "category": "vision",
+      "description": "Traduction du texte en braille (bibliothèque intégrée dans de nombreux produits).",
+      "handicaps": [
+        "cecite"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": true,
+        "linux": true,
+        "ios": false,
+        "android": false
+      },
+      "openSource": true,
+      "price": "gratuit",
+      "license": "LGPL",
+      "website": "https://liblouis.io"
+    },
+    {
+      "slug": "seeing-ai",
+      "name": "Seeing AI",
+      "category": "vision",
+      "description": "Application IA qui décrit l'environnement : texte, personnes, objets, couleurs.",
+      "handicaps": [
+        "cecite",
+        "malvoyance"
+      ],
+      "platforms": {
+        "windows": false,
+        "macos": false,
+        "linux": false,
+        "ios": true,
+        "android": true
+      },
+      "openSource": false,
+      "price": "gratuit",
+      "notes": "Application Microsoft. Android depuis 2024."
+    },
+    {
+      "slug": "be-my-eyes",
+      "name": "Be My Eyes",
+      "category": "vision",
+      "description": "Assistance visuelle à distance par volontaires et IA.",
+      "handicaps": [
+        "cecite",
+        "malvoyance"
+      ],
+      "platforms": {
+        "windows": false,
+        "macos": false,
+        "linux": false,
+        "ios": true,
+        "android": true
+      },
+      "openSource": false,
+      "price": "gratuit",
+      "website": "https://www.bemyeyes.com"
+    },
+    {
+      "slug": "envision",
+      "name": "Envision",
+      "category": "vision",
+      "description": "OCR et lecture vocale sur smartphone et lunettes connectées.",
+      "handicaps": [
+        "cecite"
+      ],
+      "platforms": {
+        "windows": false,
+        "macos": false,
+        "linux": false,
+        "ios": true,
+        "android": true
+      },
+      "openSource": false,
+      "price": "payant",
+      "website": "https://www.letsenvision.com"
+    },
+    {
+      "slug": "soundscape",
+      "name": "Microsoft Soundscape",
+      "category": "vision",
+      "description": "Navigation à pied par audio spatialisé (points d'intérêt, rues), repris par la communauté.",
+      "handicaps": [
+        "cecite",
+        "malvoyance"
+      ],
+      "platforms": {
+        "windows": false,
+        "macos": false,
+        "linux": false,
+        "ios": true,
+        "android": false
+      },
+      "openSource": true,
+      "price": "gratuit",
+      "website": "https://github.com/microsoft/soundscape",
+      "notes": "Code ouvert ; application iOS uniquement : le port Android est un manque."
+    },
+    {
+      "slug": "blindsquare",
+      "name": "BlindSquare",
+      "category": "vision",
+      "description": "GPS audio qui décrit les rues et points d'intérêt à l'approche.",
+      "handicaps": [
+        "cecite"
+      ],
+      "platforms": {
+        "windows": false,
+        "macos": false,
+        "linux": false,
+        "ios": true,
+        "android": false
+      },
+      "openSource": false,
+      "price": "payant",
+      "website": "https://www.blindsquare.com"
+    },
+    {
+      "slug": "google-lookout",
+      "name": "Google Lookout",
+      "category": "vision",
+      "description": "Application IA qui annonce le texte, les objets et les personnes autour de soi.",
+      "handicaps": [
+        "cecite",
+        "malvoyance"
+      ],
+      "platforms": {
+        "windows": false,
+        "macos": false,
+        "linux": false,
+        "ios": false,
+        "android": true
+      },
+      "openSource": false,
+      "price": "gratuit",
+      "notes": "Application Google pour Android."
+    },
+    {
+      "slug": "live-transcribe",
+      "name": "Live Transcribe (Google)",
+      "category": "audition",
+      "description": "Transcription instantanée des conversations en temps réel.",
+      "handicaps": [
+        "surdite"
+      ],
+      "platforms": {
+        "windows": false,
+        "macos": false,
+        "linux": false,
+        "ios": false,
+        "android": true
+      },
+      "openSource": false,
+      "price": "gratuit",
+      "notes": "Manque : Android uniquement ; aucune alternative libre connue multi-OS."
+    },
+    {
+      "slug": "ava",
+      "name": "Ava",
+      "category": "audition",
+      "description": "Sous-titrage en direct des conversations de groupe.",
+      "handicaps": [
+        "surdite"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": true,
+        "linux": true,
+        "ios": true,
+        "android": true
+      },
+      "openSource": false,
+      "price": "freemium",
+      "website": "https://www.ava.me"
+    },
+    {
+      "slug": "rogervoice",
+      "name": "RogerVoice",
+      "category": "audition",
+      "description": "Appels téléphoniques sous-titrés, visio-interprétation en LSF et LPC.",
+      "handicaps": [
+        "surdite"
+      ],
+      "platforms": {
+        "windows": false,
+        "macos": false,
+        "linux": false,
+        "ios": true,
+        "android": true
+      },
+      "openSource": false,
+      "price": "freemium",
+      "website": "https://www.rogervoice.com",
+      "notes": "Manque : pas d'alternative libre connue sur ce créneau."
+    },
+    {
+      "slug": "sous-titrage-auto",
+      "name": "Sous-titrage auto (Teams, Meet, PowerPoint)",
+      "category": "audition",
+      "description": "Transcription en direct des réunions et présentations.",
+      "handicaps": [
+        "surdite"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": true,
+        "linux": true,
+        "ios": true,
+        "android": true
+      },
+      "openSource": false,
+      "price": "gratuit (intégré)"
+    },
+    {
+      "slug": "proloquo2go",
+      "name": "Proloquo2Go",
+      "category": "caa",
+      "description": "Communication alternative et augmentée à symboles sur iPad avec synthèse vocale.",
+      "handicaps": [
+        "tsa",
+        "dysphasie",
+        "handicap-moteur"
+      ],
+      "platforms": {
+        "windows": false,
+        "macos": false,
+        "linux": false,
+        "ios": true,
+        "android": false
+      },
+      "openSource": false,
+      "price": "payant",
+      "website": "https://www.assistiveware.com",
+      "notes": "Manque : iOS uniquement, propriétaire : alternatives libres Cboard, Jellow."
+    },
+    {
+      "slug": "td-snap",
+      "name": "TD Snap",
+      "category": "caa",
+      "description": "Logiciel de CAA intuitif construit autour de symboles.",
+      "handicaps": [
+        "tsa",
+        "handicap-moteur"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": false,
+        "linux": false,
+        "ios": true,
+        "android": false
+      },
+      "openSource": false,
+      "price": "payant",
+      "website": "https://www.tobiidynavox.com",
+      "notes": "Aussi sur appareils dédiés Tobii. Couverture à confirmer."
+    },
+    {
+      "slug": "communicator-5",
+      "name": "Communicator 5",
+      "category": "caa",
+      "description": "CAA avancée pour les appareils Tobii Dynavox.",
+      "handicaps": [
+        "tsa",
+        "handicap-moteur"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": false,
+        "linux": false,
+        "ios": false,
+        "android": false
+      },
+      "openSource": false,
+      "price": "payant",
+      "website": "https://www.tobiidynavox.com"
+    },
+    {
+      "slug": "cboard",
+      "name": "Cboard",
+      "category": "caa",
+      "description": "Communication alternative et augmentée sur le web et mobile : tableaux de symboles avec synthèse vocale.",
+      "handicaps": [
+        "tsa",
+        "handicap-moteur",
+        "dysphasie"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": true,
+        "linux": true,
+        "ios": true,
+        "android": true
+      },
+      "openSource": true,
+      "price": "gratuit (achats intégrés sur iOS)",
+      "license": "GPL-3.0",
+      "website": "https://www.cboard.io",
+      "notes": "Fonctionne aussi comme application web dans le navigateur."
+    },
+    {
+      "slug": "letmetalk",
+      "name": "LetMeTalk",
+      "category": "caa",
+      "description": "CAA à pictogrammes gratuite sur Android.",
+      "handicaps": [
+        "tsa",
+        "handicap-moteur"
+      ],
+      "platforms": {
+        "windows": false,
+        "macos": false,
+        "linux": false,
+        "ios": false,
+        "android": true
+      },
+      "openSource": true,
+      "price": "gratuit",
+      "website": "https://github.com/thilinag/letmetalk",
+      "notes": "Manque : Android uniquement ; iOS jamais publié : un port serait précieux."
+    },
+    {
+      "slug": "plaphoons",
+      "name": "Plaphoons",
+      "category": "caa",
+      "description": "Logiciel libre de communication adaptée, d'une à plusieurs zones de clic.",
+      "handicaps": [
+        "tsa",
+        "polyhandicap",
+        "handicap-moteur"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": false,
+        "linux": false,
+        "ios": false,
+        "android": false
+      },
+      "openSource": true,
+      "price": "gratuit",
+      "notes": "Manque : Windows uniquement (fonctionne parfois via Wine) ; port Linux/macOS bienvenu."
+    },
+    {
+      "slug": "araword",
+      "name": "AraWord (AraSuite)",
+      "category": "caa",
+      "description": "Traitement de texte qui traduit la saisie en pictogrammes ARASAAC.",
+      "handicaps": [
+        "tsa",
+        "dysphasie"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": true,
+        "linux": true,
+        "ios": false,
+        "android": false
+      },
+      "openSource": true,
+      "price": "gratuit",
+      "website": "https://sourceforge.net/projects/arasuite",
+      "notes": "Java, multi-OS ; projet ancien : maintenance à reprendre."
+    },
+    {
+      "slug": "picto-selector",
+      "name": "Picto Selector",
+      "category": "caa",
+      "description": "Création de plannings visuels et de planches de pictogrammes (34 000 pictos traduits).",
+      "handicaps": [
+        "tsa",
+        "polyhandicap"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": true,
+        "linux": false,
+        "ios": false,
+        "android": false
+      },
+      "openSource": false,
+      "price": "gratuit",
+      "notes": "Manque : quasi Windows uniquement ; code propriétaire."
+    },
+    {
+      "slug": "arasaac",
+      "name": "ARASAAC",
+      "category": "caa",
+      "description": "Banque de pictogrammes libres et de ressources pour supports de communication.",
+      "handicaps": [
+        "tsa",
+        "dysphasie",
+        "polyhandicap"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": true,
+        "linux": true,
+        "ios": false,
+        "android": false
+      },
+      "openSource": true,
+      "price": "gratuit",
+      "license": "CC BY-NC-SA",
+      "website": "https://arasaac.org",
+      "notes": "Ressource libre (usage non commercial), consultable dans le navigateur mobile."
+    },
+    {
+      "slug": "picto-facile",
+      "name": "Picto Facile",
+      "category": "caa",
+      "description": "Découpe une phrase en mots et génère un PDF en pictogrammes.",
+      "handicaps": [
+        "tsa",
+        "dysphasie"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": true,
+        "linux": true,
+        "ios": false,
+        "android": false
+      },
+      "openSource": false,
+      "price": "gratuit",
+      "notes": "Service web."
+    },
+    {
+      "slug": "jellow",
+      "name": "Jellow Communicator",
+      "category": "caa",
+      "description": "CAA simple à icônes conçue pour les enfants, avec synthèse vocale.",
+      "handicaps": [
+        "tsa",
+        "dysphasie",
+        "handicap-moteur"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": true,
+        "linux": true,
+        "ios": false,
+        "android": true
+      },
+      "openSource": true,
+      "price": "gratuit",
+      "license": "BSD (code)",
+      "website": "https://www.jellow.org",
+      "notes": "Application web + Android ; iOS jamais publié : un manque."
+    },
+    {
+      "slug": "grid-3",
+      "name": "Grid 3",
+      "category": "caa",
+      "description": "CAA complète : grilles de symboles, claviers, logiciels pédagogiques et commande de l'environnement.",
+      "handicaps": [
+        "tsa",
+        "handicap-moteur"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": false,
+        "linux": false,
+        "ios": false,
+        "android": false
+      },
+      "openSource": false,
+      "price": "payant",
+      "website": "https://www.thinksmartbox.com",
+      "notes": "Manque : Windows uniquement, propriétaire."
+    },
+    {
+      "slug": "choiceworks",
+      "name": "Choiceworks",
+      "category": "caa",
+      "description": "Emplois du temps visuels et gestion des routines en pictogrammes.",
+      "handicaps": [
+        "tsa",
+        "tdah"
+      ],
+      "platforms": {
+        "windows": false,
+        "macos": false,
+        "linux": false,
+        "ios": true,
+        "android": false
+      },
+      "openSource": false,
+      "price": "payant",
+      "notes": "Manque : iOS uniquement ; alternative libre à construire."
+    },
+    {
+      "slug": "widgit-online",
+      "name": "Widgit Online",
+      "category": "caa",
+      "description": "Création de documents illustrés de symboles pour soutenir la compréhension.",
+      "handicaps": [
+        "tsa",
+        "dysphasie"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": true,
+        "linux": true,
+        "ios": false,
+        "android": false
+      },
+      "openSource": false,
+      "price": "payant",
+      "website": "https://www.widgit.com",
+      "notes": "Service web."
+    },
+    {
+      "slug": "proloquo4text",
+      "name": "Proloquo4Text",
+      "category": "caa",
+      "description": "CAA textuelle avec synthèse vocale pour les personnes qui savent lire.",
+      "handicaps": [
+        "handicap-moteur",
+        "tsa"
+      ],
+      "platforms": {
+        "windows": false,
+        "macos": false,
+        "linux": false,
+        "ios": true,
+        "android": true
+      },
+      "openSource": false,
+      "price": "payant",
+      "website": "https://www.assistiveware.com"
     },
     {
       "slug": "optikey",
@@ -170,17 +1530,116 @@
       "openSource": true,
       "price": "gratuit",
       "website": "https://github.com/OptiKey/OptiKey",
-      "notes": "Manque : pas d'équivalent libre sur macOS et Linux."
+      "notes": "Manque : Windows uniquement ; pas d'équivalent libre sur macOS et Linux."
     },
     {
-      "slug": "cboard",
-      "name": "Cboard",
-      "category": "caa",
-      "description": "Communication alternative et augmentée sur le web et mobile : tableaux de symboles avec synthèse vocale.",
+      "slug": "eviacam",
+      "name": "Enable Viacam (eViacam)",
+      "category": "moteur",
+      "description": "Souris contrôlée par les mouvements de tête via une simple webcam.",
       "handicaps": [
-        "tsa",
+        "handicap-moteur"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": false,
+        "linux": true,
+        "ios": false,
+        "android": false
+      },
+      "openSource": true,
+      "price": "gratuit",
+      "website": "https://github.com/cmauri/eviacam",
+      "notes": "Manque : pas de version macOS."
+    },
+    {
+      "slug": "camera-mouse",
+      "name": "Camera Mouse",
+      "category": "moteur",
+      "description": "Souris contrôlée par les mouvements de tête.",
+      "handicaps": [
+        "handicap-moteur"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": false,
+        "linux": false,
+        "ios": false,
+        "android": false
+      },
+      "openSource": false,
+      "price": "gratuit",
+      "website": "http://www.cameramouse.org",
+      "notes": "Manque : Windows uniquement, propriétaire."
+    },
+    {
+      "slug": "tobii-dynavox",
+      "name": "Tobii Dynavox (gamme oculaire)",
+      "category": "moteur",
+      "description": "Gamme commerciale de commande oculaire et de CAA.",
+      "handicaps": [
+        "handicap-moteur"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": false,
+        "linux": false,
+        "ios": false,
+        "android": false
+      },
+      "openSource": false,
+      "price": "payant",
+      "website": "https://www.tobiidynavox.com"
+    },
+    {
+      "slug": "dasher",
+      "name": "Dasher",
+      "category": "moteur",
+      "description": "Saisie de texte sans clavier par navigation continue à l'écran.",
+      "handicaps": [
         "handicap-moteur",
-        "dysphasie"
+        "dyspraxie"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": true,
+        "linux": true,
+        "ios": false,
+        "android": false
+      },
+      "openSource": true,
+      "price": "gratuit",
+      "license": "GPL",
+      "website": "https://www.inference.org.uk/dasher/",
+      "notes": "Manque : pas de version mobile moderne."
+    },
+    {
+      "slug": "clavier-visuel-windows",
+      "name": "Clavier visuel Windows",
+      "category": "moteur",
+      "description": "Clavier à l'écran pilotable au clic, au toucher ou au regard.",
+      "handicaps": [
+        "handicap-moteur"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": false,
+        "linux": false,
+        "ios": false,
+        "android": false
+      },
+      "openSource": false,
+      "price": "gratuit (intégré)",
+      "notes": "Équivalents intégrés sur macOS et Linux."
+    },
+    {
+      "slug": "assistants-vocaux",
+      "name": "Assistants vocaux (Alexa, Google Assistant)",
+      "category": "moteur",
+      "description": "Contrôle de la maison, des rappels et de la musique à la voix.",
+      "handicaps": [
+        "handicap-moteur",
+        "malvoyance"
       ],
       "platforms": {
         "windows": true,
@@ -189,19 +1648,17 @@
         "ios": true,
         "android": true
       },
-      "openSource": true,
-      "license": "GPL-3.0",
-      "price": "gratuit (achats intégrés sur iOS)",
-      "website": "https://www.cboard.io/",
-      "notes": "Fonctionne aussi comme application web dans le navigateur."
+      "openSource": false,
+      "price": "gratuit"
     },
     {
-      "slug": "rogervoice",
-      "name": "RogerVoice",
-      "category": "audition",
-      "description": "Appels téléphoniques sous-titrés et visio-interprétation en LSF et LPC.",
+      "slug": "acces-contacteurs",
+      "name": "Accès par contacteurs (Switch Control, Switch Access)",
+      "category": "moteur",
+      "description": "Pilotage du téléphone ou de la tablette avec un ou deux boutons.",
       "handicaps": [
-        "surdite"
+        "handicap-moteur",
+        "polyhandicap"
       ],
       "platforms": {
         "windows": false,
@@ -211,9 +1668,448 @@
         "android": true
       },
       "openSource": false,
+      "price": "gratuit (intégré)",
+      "notes": "Intégré à iOS (Switch Control) et Android (Switch Access) ; sur desktop via logiciels dédiés."
+    },
+    {
+      "slug": "toutenclic",
+      "name": "ToutenClic",
+      "category": "moteur",
+      "description": "Adaptation des exercices scolaires pour élèves n'utilisant qu'une souris.",
+      "handicaps": [
+        "handicap-moteur"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": false,
+        "linux": false,
+        "ios": false,
+        "android": false
+      },
+      "openSource": true,
+      "price": "gratuit",
+      "notes": "Manque : Windows uniquement."
+    },
+    {
+      "slug": "picolo",
+      "name": "Picolo",
+      "category": "polyhandicap",
+      "description": "Activités ludiques multimédia pour apprendre la relation cause à effet sur ordinateur.",
+      "handicaps": [
+        "polyhandicap"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": false,
+        "linux": false,
+        "ios": false,
+        "android": false
+      },
+      "openSource": false,
+      "price": "gratuit",
+      "website": "https://techlab-handicap.org/produit/picolo/",
+      "notes": "Manque : Windows uniquement, code non publié."
+    },
+    {
+      "slug": "boutons-magiques",
+      "name": "Boutons Magiques",
+      "category": "polyhandicap",
+      "description": "Relation cause à effet avec un ou deux contacteurs, via diaporamas personnalisables.",
+      "handicaps": [
+        "polyhandicap"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": false,
+        "linux": false,
+        "ios": false,
+        "android": false
+      },
+      "openSource": false,
+      "price": "gratuit",
+      "notes": "Manque : Windows uniquement, code non publié."
+    },
+    {
+      "slug": "cf-plugins",
+      "name": "Plug-ins Word et LibreOffice du Cartable Fantastique",
+      "category": "adaptation-scolaire",
+      "description": "Barre d'outils (versions élève et adulte adaptateur) pour utiliser l'ordinateur en classe et adapter les documents.",
+      "handicaps": [
+        "dyspraxie",
+        "dyslexie"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": true,
+        "linux": true,
+        "ios": false,
+        "android": false
+      },
+      "openSource": false,
+      "price": "gratuit",
+      "website": "https://www.cartablefantastique.fr",
+      "notes": "Code non publié."
+    },
+    {
+      "slug": "cahiers-fantastiques",
+      "name": "Les Cahiers Fantastiques",
+      "category": "adaptation-scolaire",
+      "description": "Plateforme en ligne pour créer rapidement des exercices numériques adaptés.",
+      "handicaps": [
+        "dyspraxie"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": true,
+        "linux": true,
+        "ios": false,
+        "android": false
+      },
+      "openSource": false,
+      "price": "gratuit",
+      "website": "https://www.cartablefantastique.fr"
+    },
+    {
+      "slug": "fantastiques-exercices",
+      "name": "Les Fantastiques Exercices",
+      "category": "adaptation-scolaire",
+      "description": "Base de plus de 1 200 exercices de français adaptés (cycles 2 et 3).",
+      "handicaps": [
+        "dyspraxie"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": true,
+        "linux": true,
+        "ios": false,
+        "android": false
+      },
+      "openSource": false,
+      "price": "gratuit",
+      "website": "https://www.cartablefantastique.fr"
+    },
+    {
+      "slug": "cf-kits-maths",
+      "name": "Kits mathématiques du Cartable Fantastique",
+      "category": "adaptation-scolaire",
+      "description": "Gabarits de numération et d'opérations, mémos à imprimer ou cartonnés.",
+      "handicaps": [
+        "dyspraxie",
+        "dyscalculie"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": true,
+        "linux": true,
+        "ios": false,
+        "android": false
+      },
+      "openSource": false,
+      "price": "gratuit",
+      "website": "https://www.cartablefantastique.fr",
+      "notes": "Ressources à imprimer."
+    },
+    {
+      "slug": "cf-agenda",
+      "name": "Agenda numérique et cahier du jour du Cartable Fantastique",
+      "category": "adaptation-scolaire",
+      "description": "Organisation scolaire numérique : emploi du temps, devoirs, cahier de cours.",
+      "handicaps": [
+        "dyspraxie",
+        "tdah"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": true,
+        "linux": false,
+        "ios": false,
+        "android": false
+      },
+      "openSource": false,
+      "price": "gratuit",
+      "website": "https://www.cartablefantastique.fr"
+    },
+    {
+      "slug": "geogebra",
+      "name": "GeoGebra",
+      "category": "maths",
+      "description": "Mathématiques dynamiques : géométrie, fonctions, graphiques, tableaux.",
+      "handicaps": [
+        "dyscalculie",
+        "dyspraxie"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": true,
+        "linux": true,
+        "ios": true,
+        "android": true
+      },
+      "openSource": true,
+      "price": "gratuit",
+      "license": "GPL",
+      "website": "https://www.geogebra.org"
+    },
+    {
+      "slug": "numworks",
+      "name": "NumWorks",
+      "category": "maths",
+      "description": "Calculatrice scientifique dont le logiciel et le contenu sont ouverts (avec simulateur web et apps).",
+      "handicaps": [
+        "dyscalculie",
+        "dyspraxie"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": true,
+        "linux": true,
+        "ios": true,
+        "android": true
+      },
+      "openSource": true,
+      "price": "payant (matériel), logiciel gratuit",
+      "website": "https://www.numworks.com",
+      "notes": "Calculatrice physique open source, simulateur utilisable partout."
+    },
+    {
+      "slug": "calcularis",
+      "name": "Calcularis",
+      "category": "maths",
+      "description": "Entraînement adaptatif du sens des nombres, validé scientifiquement.",
+      "handicaps": [
+        "dyscalculie"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": true,
+        "linux": true,
+        "ios": false,
+        "android": false
+      },
+      "openSource": false,
+      "price": "payant",
+      "website": "https://dybuster.com",
+      "notes": "Service web ; alternative libre à construire."
+    },
+    {
+      "slug": "dedys",
+      "name": "Dédys",
+      "category": "maths",
+      "description": "Exercices en ligne de nombres et d'opérations avec consignes oralisées.",
+      "handicaps": [
+        "dyscalculie"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": true,
+        "linux": true,
+        "ios": false,
+        "android": false
+      },
+      "openSource": false,
+      "price": "gratuit",
+      "notes": "Service web."
+    },
+    {
+      "slug": "modmath",
+      "name": "ModMath",
+      "category": "maths",
+      "description": "Écriture des mathématiques au clavier, sans crayon.",
+      "handicaps": [
+        "dyspraxie",
+        "dyscalculie"
+      ],
+      "platforms": {
+        "windows": false,
+        "macos": false,
+        "linux": false,
+        "ios": true,
+        "android": false
+      },
+      "openSource": false,
+      "price": "gratuit",
+      "notes": "Manque : iPad uniquement ; alternative libre multi-OS à construire."
+    },
+    {
+      "slug": "time-timer",
+      "name": "Time Timer",
+      "category": "organisation",
+      "description": "Minuteur visuel qui rend le temps concret.",
+      "handicaps": [
+        "tdah",
+        "tsa"
+      ],
+      "platforms": {
+        "windows": false,
+        "macos": false,
+        "linux": false,
+        "ios": true,
+        "android": true
+      },
+      "openSource": false,
+      "price": "payant",
+      "website": "https://www.timetimer.com",
+      "notes": "Existe aussi en minuteurs physiques ; « Time Timer » est une marque : un clone libre s'appellera minuteur visuel."
+    },
+    {
+      "slug": "habitica",
+      "name": "Habitica",
+      "category": "organisation",
+      "description": "Gestion de tâches et d'habitudes sous forme de jeu.",
+      "handicaps": [
+        "tdah"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": true,
+        "linux": true,
+        "ios": true,
+        "android": true
+      },
+      "openSource": true,
       "price": "freemium",
-      "website": "https://www.rogervoice.com/",
-      "notes": "Manque : pas d'alternative libre connue sur ce créneau."
+      "website": "https://habitica.com"
+    },
+    {
+      "slug": "loop-habit-tracker",
+      "name": "Loop Habit Tracker",
+      "category": "organisation",
+      "description": "Suivi d'habitudes et de routines avec notifications et statistiques.",
+      "handicaps": [
+        "tdah"
+      ],
+      "platforms": {
+        "windows": false,
+        "macos": false,
+        "linux": false,
+        "ios": false,
+        "android": true
+      },
+      "openSource": true,
+      "price": "gratuit",
+      "license": "GPL-3.0",
+      "website": "https://github.com/iSoron/uhabits",
+      "notes": "Manque : Android uniquement ; pas de port libre sur desktop ni iOS."
+    },
+    {
+      "slug": "forest",
+      "name": "Forest",
+      "category": "organisation",
+      "description": "Concentration gamifiée : on fait pousser un arbre tant qu'on ne quitte pas la tâche.",
+      "handicaps": [
+        "tdah"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": true,
+        "linux": true,
+        "ios": true,
+        "android": true
+      },
+      "openSource": false,
+      "price": "payant (mobile) / freemium",
+      "website": "https://www.forestapp.cc",
+      "notes": "Extension navigateur pour les postes de travail."
+    },
+    {
+      "slug": "trello-todoist",
+      "name": "Trello et Todoist",
+      "category": "organisation",
+      "description": "Gestion visuelle de tâches et rappels automatiques.",
+      "handicaps": [
+        "tdah"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": true,
+        "linux": true,
+        "ios": true,
+        "android": true
+      },
+      "openSource": false,
+      "price": "freemium"
+    },
+    {
+      "slug": "freeplane",
+      "name": "Freeplane",
+      "category": "organisation",
+      "description": "Cartes mentales libres pour organiser les idées.",
+      "handicaps": [
+        "tdah",
+        "dyslexie"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": true,
+        "linux": true,
+        "ios": false,
+        "android": false
+      },
+      "openSource": true,
+      "price": "gratuit",
+      "license": "GPL",
+      "website": "https://www.freeplane.org"
+    },
+    {
+      "slug": "otter-ai",
+      "name": "Otter.ai",
+      "category": "organisation",
+      "description": "Transcription automatique des réunions avec notes.",
+      "handicaps": [
+        "surdite",
+        "tdah",
+        "dyslexie"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": true,
+        "linux": true,
+        "ios": true,
+        "android": true
+      },
+      "openSource": false,
+      "price": "freemium",
+      "website": "https://otter.ai"
+    },
+    {
+      "slug": "glean-sonocent",
+      "name": "Glean et Sonocent",
+      "category": "organisation",
+      "description": "Prise de notes audio structurée pour se concentrer sur l'écoute.",
+      "handicaps": [
+        "dyslexie",
+        "surdite",
+        "tdah"
+      ],
+      "platforms": {
+        "windows": true,
+        "macos": true,
+        "linux": false,
+        "ios": false,
+        "android": false
+      },
+      "openSource": false,
+      "price": "payant",
+      "notes": "Manque : desktop Windows/macOS, propriétaire."
+    },
+    {
+      "slug": "goodnotes",
+      "name": "GoodNotes",
+      "category": "organisation",
+      "description": "Cahiers numériques manuscrits avec mise en page libre et recherche.",
+      "handicaps": [
+        "dyspraxie"
+      ],
+      "platforms": {
+        "windows": false,
+        "macos": true,
+        "linux": false,
+        "ios": true,
+        "android": true
+      },
+      "openSource": false,
+      "price": "freemium",
+      "website": "https://goodnotes.com"
     }
   ]
 }

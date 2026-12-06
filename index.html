@@ -5,44 +5,52 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>La Panoplie — outils d'assistance libres et multi-OS</title>
 <meta name="description" content="L'annuaire vivant des outils numériques d'assistance : filtres par handicap, besoin, système et licence, et matrice des manques à combler.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b6e4f'/%3E%3Ctext x='16' y='22' font-family='sans-serif' font-size='17' font-weight='700' fill='%23ffffff' text-anchor='middle'%3EP%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
+<a class="skip-link" href="#grid">Aller au contenu principal</a>
 <header>
   <h1>La Panoplie</h1>
   <p class="tagline">Des outils numériques libres et multi-OS pour les personnes en situation de handicap, leurs familles et les professionnels.</p>
+  <button type="button" id="filters-toggle" aria-expanded="false" aria-controls="filters-panel">
+    <span class="burger" aria-hidden="true"><span></span><span></span><span></span></span>
+    <span>Filtres</span>
+  </button>
 </header>
-<form id="filters" role="search" aria-label="Filtrer les outils">
-  <label>Recherche <input type="search" id="q" placeholder="Nom, mot-clé..."></label>
-  <label>Handicap
-    <select id="handicap"><option value="">Tous</option></select>
-  </label>
-  <label>Catégorie
-    <select id="category"><option value="">Toutes</option></select>
-  </label>
-  <label>Besoin
-    <select id="besoin" title="Affiche tous les outils qui répondent au même besoin : ce sont des alternatives entre eux."><option value="">Tous</option></select>
-  </label>
-  <label>Sur l'OS
-    <select id="os">
-      <option value="">Tous</option>
-      <option value="windows">Windows</option>
-      <option value="macos">macOS</option>
-      <option value="linux">Linux</option>
-      <option value="ios">iOS</option>
-      <option value="android">Android</option>
-    </select>
-  </label>
-  <label>Licence
-    <select id="oss">
-      <option value="">Toutes</option>
-      <option value="libre">Open source</option>
-      <option value="propriétaire">Propriétaire</option>
-    </select>
-  </label>
-</form>
+<div id="filters-panel">
+  <form id="filters" role="search" aria-label="Filtrer les outils">
+    <label for="q">Recherche <input type="search" id="q" placeholder="Nom, mot-clé..." autocomplete="off"></label>
+    <label for="handicap">Handicap
+      <select id="handicap"><option value="">Tous</option></select>
+    </label>
+    <label for="category">Catégorie
+      <select id="category"><option value="">Toutes</option></select>
+    </label>
+    <label for="besoin">Besoin
+      <select id="besoin" title="Affiche tous les outils qui répondent au même besoin : ce sont des alternatives entre eux."><option value="">Tous</option></select>
+    </label>
+    <label for="os">Sur l'OS
+      <select id="os">
+        <option value="">Tous</option>
+        <option value="windows">Windows</option>
+        <option value="macos">macOS</option>
+        <option value="linux">Linux</option>
+        <option value="ios">iOS</option>
+        <option value="android">Android</option>
+      </select>
+    </label>
+    <label for="oss">Licence
+      <select id="oss">
+        <option value="">Toutes</option>
+        <option value="libre">Open source</option>
+        <option value="propriétaire">Propriétaire</option>
+      </select>
+    </label>
+  </form>
+</div>
 <p id="count" aria-live="polite"></p>
-<main id="grid" aria-busy="true"><p>Chargement des fiches...</p></main>
+<main id="grid" tabindex="-1" aria-busy="true"><p>Chargement des fiches...</p><noscript><p>L'annuaire a besoin de JavaScript pour charger les fiches depuis <code>data/tools.json</code>. Activez JavaScript pour consulter la liste des outils.</p></noscript></main>
 <footer>
   <p>Un outil manque ? Une case vide de la matrice vous intrigue ? Ouvrez une issue sur <a href="https://github.com/La-panoplie/annuaire/issues">GitHub</a>.</p>
   <p>Deux outils qui répondent au même besoin sont des alternatives : le filtre « Besoin » les affiche ensemble.</p>

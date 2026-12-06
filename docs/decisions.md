@@ -47,3 +47,9 @@
 **Décision.** Le site expose un filtre « Prix » qui classe chaque fiche selon le début du champ `price` (`gratuit`, `freemium`, `payant`). Les liens « Site officiel » s'ouvrent dans un nouvel onglet (`target="_blank" rel="noopener noreferrer"`). Chaque URL de fiche est vérifiée périodiquement : lien déplacé = URL corrigée, outil disparu = fiche retirée.
 
 **Conséquences.** Le champ `price` garde ses précisions libres entre parenthèses, mais sa catégorie de filtre est son préfixe. Toute fiche ajoutée doit porter un `website` vérifiable. Le retrait d'une fiche reste documenté en PR (règle « jamais de suppression sans discussion » : la PR joue ce rôle).
+
+## ADR-009 — Site servi à la racine via le dépôt `La-panoplie.github.io`
+
+**Décision.** Le site de l'annuaire est servi à `https://la-panoplie.github.io/` depuis le dépôt d'organisation `La-panoplie.github.io`, qui contient une copie statique de `index.html`, `assets/` et `data/`. Le dépôt `annuaire` reste la source canonique (ADR-001) et continue de servir le site à `/annuaire/`.
+
+**Conséquences.** Toute modification du site ou des données se fait d'abord dans `annuaire`, puis est resynchronisée dans `La-panoplie.github.io` (`index.html`, `assets/`, `data/` identiques des deux côtés).

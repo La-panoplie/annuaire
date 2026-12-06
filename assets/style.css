@@ -39,6 +39,7 @@ input:focus-visible, select:focus-visible { outline: 3px solid var(--accent); ou
 }
 .badge.oss { background: #dff0e8; color: #0b6e4f; font-weight: 600; }
 .badge.proprietary { background: #f7e8e8; color: #8f2f2f; font-weight: 600; }
+.badge.uc { background: #e3edf7; color: #1f4e79; }
 .platforms { display: flex; gap: 0.3rem; margin: 0; }
 .os {
   font-size: 0.75rem; font-weight: 700; padding: 0.15rem 0.4rem;
@@ -55,5 +56,6 @@ a { color: var(--accent); }
 @media (prefers-color-scheme: dark) {
   :root { --bg: #101214; --card: #191c1f; --text: #e8e8e8; --muted: #9aa4ad; --line: #2a2f34; }
   .badge { background: #23272c; color: #d8d8d8; }
+  .badge.uc { background: #1d2836; color: #a8c7e8; }
   .os { background: #23272c; }
 }

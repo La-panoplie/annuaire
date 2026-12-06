@@ -32,7 +32,7 @@
 - La couverture OS reflète ce qui **existe réellement**, pas ce qui est prévu par l'éditeur. En cas de doute : marquer « à confirmer » dans `notes` et chercher/ouvrir une issue.
 - Ne jamais supprimer une fiche sans en avoir discuté dans une issue.
 - **Valider le JSON avant tout commit** (le site casse sinon silencieusement).
-- Après toute modification de données, vérifier le site : recherche, filtres (handicap, catégorie, besoin, OS, licence), compteur de résultats.
+- Après toute modification de données, vérifier le site : recherche, filtres (handicap, catégorie, besoin, OS, licence, prix), compteur de résultats.
 - Les notes de type « Manque : ... » alimentent la matrice : les formuler précisément (quel OS, quel statut open-source).
 - Un besoin (`usecase`) sans aucun outil libre multi-OS est un **manque prioritaire** pour la fabrique d'outils : le signaler dans l'issue correspondante.
 
@@ -42,6 +42,7 @@
 - Tester chaque écran **au clavier seul**, et si possible avec un lecteur d'écran (NVDA, Orca, VoiceOver).
 - Mode sombre via `prefers-color-scheme` : ne pas casser les contrastes.
 - Le site doit rester fonctionnel hors ligne sur les données locales (fichiers relatifs, pas d'appel externe).
+- Les liens externes du site (notamment « Site officiel » des fiches) s'ouvrent dans un nouvel onglet : `target="_blank" rel="noopener noreferrer"`.
 - Le site est responsive : sous 48 rem, le panneau de filtres est replié derrière un bouton « Filtres » (`aria-expanded`/`aria-controls`, fermeture avec Échap et renvoi du focus au bouton). Toute évolution doit rester utilisable au clavier seul et testée à ce niveau (ADR-007).
 
 ## Workflow

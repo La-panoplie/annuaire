@@ -4,7 +4,7 @@
 
 Ce dépôt est le cœur de **La Panoplie** :
 
-1. **L'annuaire vivant** : le catalogue filtrable de tous les outils d'assistance numérique (lecture, écriture, communication, vision, audition, moteur, organisation...). Il tourne en site statique sur GitHub Pages.
+1. **L'annuaire vivant** : le catalogue filtrable de tous les outils d'assistance numérique (lecture, écriture, communication, vision, audition, moteur, organisation...). Il tourne en site statique sur GitHub Pages : [la-panoplie.github.io/annuaire](https://la-panoplie.github.io/annuaire/).
 2. **La matrice des manques** : chaque fiche affiche la couverture Windows / macOS / Linux / iOS / Android et le statut open-source. **Chaque case vide devient une issue GitHub** : la roadmap est l'annuaire.
 3. **La fabrique d'outils** : les manques les plus criants sont comblés par des applications libres multi-OS en Rust, développées dans des dépôts séparés de cette organisation. Premier chantier : un prédicteur de mots français (alternative libre à PhonoWriter, aujourd'hui Windows uniquement).
 
@@ -30,4 +30,4 @@ Ce dépôt est le cœur de **La Panoplie** :
 
 ## English
 
-La Panoplie (French for "the full toolkit") is an open-source directory of assistive software with a twist: every gap in the OS / open-source coverage matrix automatically becomes a GitHub issue, and the community builds free, multi-OS (Rust) alternatives to fill those gaps. The directory runs as a static site on GitHub Pages. Contributions welcome, in French or English.
+La Panoplie (French for "the full toolkit") is an open-source directory of assistive software with a twist: every gap in the OS / open-source coverage matrix automatically becomes a GitHub issue, and the community builds free, multi-OS (Rust) alternatives to fill those gaps. The directory runs as a static site on GitHub Pages at [la-panoplie.github.io/annuaire](https://la-panoplie.github.io/annuaire/). Contributions welcome, in French or English.
